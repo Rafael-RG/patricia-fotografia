@@ -11,7 +11,7 @@ El repositorio tiene un remoto exclusivo para este proyecto:
 - **Framework:** Next.js 16.5.1 con App Router
 - **Build:** aplicación Node.js, no exportación estática por defecto
 
-Todavía no se confirmó el plan de Hostinger, la disponibilidad de Node.js ni la modalidad de despliegue desde GitHub.
+El commit inicial `eacc1b3` ya fue publicado en `origin/main`. Todavía no se confirmó el plan de Hostinger, la disponibilidad de Node.js ni la modalidad de despliegue desde GitHub.
 
 ## Estrategia recomendada
 
@@ -26,7 +26,7 @@ Estos valores deben confirmarse en el panel de Hostinger antes de guardarlos:
 | Parámetro | Valor previsto | Estado |
 |---|---|---|
 | Repositorio | `Rafael-RG/patricia-fotografia` | Confirmado localmente |
-| Rama | `main` | Prevista; aún sin commit/push inicial |
+| Rama | `main` | Confirmada; commit inicial publicado |
 | Framework | Next.js | Confirmado |
 | Node.js | `20.9.0` o superior compatible con Hostinger | Pendiente de confirmar en el plan |
 | Directorio raíz | raíz del repositorio | Previsto |
@@ -93,7 +93,7 @@ Cuando Patricia apruebe el sitio:
 - Plan de Hostinger y soporte de Node.js no confirmados.
 - Dominio temporal todavía no seleccionado.
 - Integración GitHub–Hostinger todavía no configurada.
-- No existe aún un commit inicial en GitHub.
+- El commit inicial ya está publicado en GitHub; falta comprobar que Hostinger pueda consumirlo.
 - No se ejecutó una prueba de despliegue ni de auto-deploy.
 - No se configuró protección adicional de acceso.
 - No se incorporaron credenciales ni secretos.

@@ -59,7 +59,8 @@
 - **Decisión:** conservar la aplicación como Next.js Node.js y no forzar exportación estática hasta comprobar la compatibilidad real del plan de Hostinger.
 - **Implementado:** `.env.example`, requisito mínimo de Node.js `>=20.9.0` y `docs/10-despliegue-hostinger.md`.
 - **Comprobación externa:** la cuenta de Hostinger está autenticada y contiene sitios existentes; se evitó modificar dominios o proyectos ajenos. El flujo abierto correspondía a `buroagencia.com` y fue cancelado.
-- **Pendientes:** seleccionar dominio temporal exclusivo, confirmar plan y soporte Node.js, conectar GitHub, configurar auto-deploy, realizar push inicial, probar HTTPS y comprobar el sitio online.
+- **Estado del repositorio:** commit inicial `eacc1b3` publicado en `origin/main`.
+- **Pendientes:** seleccionar dominio temporal exclusivo, confirmar plan y soporte Node.js, conectar GitHub, configurar auto-deploy, probar HTTPS y comprobar el sitio online.
 
 ## Formato para futuras entradas
 

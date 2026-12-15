@@ -26,7 +26,7 @@ Auditoría SEO técnica y de contenidos; pruebas responsive, teclado, contraste,
 
 ## Etapa 6 — Despliegue
 
-**Estado: preparación iniciada, despliegue pendiente.** Verificar el plan de Hostinger, configurar una aplicación Node.js y dominio temporal exclusivo, vincular GitHub, probar build/HTTPS/rutas/recursos, documentar el flujo de actualización y activar indexación solo con aprobación explícita.
+**Estado: preparación local completada; despliegue pendiente.** El commit inicial ya fue publicado en GitHub. Falta verificar el plan de Hostinger, configurar una aplicación Node.js y dominio temporal exclusivo, vincular GitHub, probar build/HTTPS/rutas/recursos, documentar el flujo de actualización y activar indexación solo con aprobación explícita.
 
 ## Fuera de esta fase
 
