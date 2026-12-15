@@ -26,7 +26,7 @@ Auditoría SEO técnica y de contenidos; pruebas responsive, teclado, contraste,
 
 ## Etapa 6 — Despliegue
 
-**Estado: primer intento ejecutado; corrección técnica pendiente de redeploy.** Hostinger quedó vinculado a `Rafael-RG/patricia-fotografia`, rama `main`, en el temporal `dazzling-greenyellow-snake-90.hostingersite.com`. El primer build falló porque el sandbox de Hostinger no pudo conectar los procesos secundarios de Turbopack por loopback. Se incorporó la estrategia `workerThreads` en Next.js; falta publicar la corrección y reintentar el despliegue, además de probar HTTPS, rutas y recursos.
+**Estado: desplegado en entorno temporal; validación final pendiente.** Hostinger quedó vinculado a `Rafael-RG/patricia-fotografia`, rama `main`, en `rare-darkslateblue-termite-61.hostingersite.com`. Tras incorporar la estrategia `workerThreads` en Next.js, el build completó y la home fue verificada visualmente. Falta revisar responsive en el entorno online, rutas internas, HTTPS, SEO técnico y reemplazar las fotografías provisionales antes de una publicación definitiva.
 
 ## Fuera de esta fase
 

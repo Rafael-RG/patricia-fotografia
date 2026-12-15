@@ -70,6 +70,14 @@
 - **Estado:** corrección local lista; falta publicar el commit y reintentar el build en `dazzling-greenyellow-snake-90.hostingersite.com`.
 - **Validación requerida:** sí; comprobar build, runtime, HTTPS, rutas, assets, robots y que la indexación permanezca bloqueada.
 
+## 2026-12-14 — Despliegue temporal completado
+
+- **Tipo:** avance / validación externa.
+- **Resultado:** Hostinger desplegó correctamente el commit `cdfc9eb` desde `Rafael-RG/patricia-fotografia`, rama `main`, en `rare-darkslateblue-termite-61.hostingersite.com`.
+- **Configuración verificada:** Next.js, Node.js 20.x, runtime Node.js, raíz `./`, `npm run build`, salida `.next` y `NEXT_PUBLIC_SITE_URL` configurada.
+- **Comprobación:** la home publicada carga correctamente y se verificó visualmente el header, hero, navegación, tipografías, fotografía provisional y CTA en escritorio.
+- **Pendientes:** validar tablet y celular sobre el dominio temporal, revisar rutas internas/HTTPS/robots/sitemap, confirmar auto-deploy y sustituir recursos provisionales antes de publicar definitivamente.
+
 ## Formato para futuras entradas
 
 ### [AAAA-MM-DD] — [Título]
