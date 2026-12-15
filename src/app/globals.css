@@ -47,6 +47,11 @@ p { margin: 0; }
 .editorial-link-light:hover { color: var(--color-ivory-warm); }
 .home-hero-vertical { position: absolute; top: 50%; right: 2rem; z-index: 2; color: rgba(242, 233, 216, .7); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; writing-mode: vertical-rl; transform: translateY(-50%); }
 .home-categories { background: var(--color-paper); }
+.portfolio-category-links { display: grid; gap: 1rem; }
+.portfolio-category { display: block; border-top: 1px solid color-mix(in srgb, var(--color-toasted-brown) 40%, transparent); padding-block: 1.25rem; transition: border-color .25s ease; }
+.portfolio-category:hover { border-color: var(--color-toasted-brown); }
+.category-icon { width: 3.25rem; height: 2.5rem; fill: none; stroke: var(--color-toasted-brown); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.25; transition: transform .25s ease, stroke .25s ease; }
+.portfolio-category:hover .category-icon { stroke: var(--color-carmine); transform: translateY(-.15rem); }
 .section-heading-row { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(12rem, .55fr); align-items: end; gap: 3rem; }
 .section-heading-row h2 { max-width: 52rem; margin-top: 1.5rem; color: var(--color-toasted-brown); }
 .section-aside { max-width: 18rem; justify-self: end; color: color-mix(in srgb, var(--color-toasted-brown) 75%, transparent); font-size: .95rem; }
@@ -91,5 +96,6 @@ p { margin: 0; }
 @keyframes slow-drift { from { transform: scale(1.03); } to { transform: scale(1.1); } }
 @supports not (animation-timeline: view()) { .reveal-on-scroll { animation: none; } }
 @media (max-width: 800px) { .home-hero { min-height: 42rem; } .home-hero-content { min-height: 42rem; padding-bottom: 5rem; } .home-hero-vertical { display: none; } .trajectory-grid { grid-template-columns: 1fr; } .section-heading-row { grid-template-columns: 1fr; gap: 1.5rem; } .section-aside { justify-self: start; } .trajectory-detail { width: min(65vw, 18rem); margin-top: 1rem; justify-self: center; } .perspectives-grid { min-height: 35rem; margin-top: 4rem; } .perspective-image-main { left: 0; width: 68%; } .perspective-image-detail { right: 0; width: 48%; } .perspective-caption { bottom: -2.5rem; } }
+@media (min-width: 801px) { .portfolio-category-links { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; } }
 @media (max-width: 520px) { .home-hero h1 { font-size: clamp(2.55rem, 11vw, 3.8rem); } .home-hero-description { font-size: 1rem; } .home-hero-image img { object-position: 63% center; } .immersive-scroll-section, .immersive-scroll-content { min-height: 70vh; } .immersive-scroll-content blockquote { font-size: clamp(2rem, 9vw, 3rem); } .perspectives-grid { min-height: 28rem; } .testimonial-placeholder { min-height: 11rem; padding-right: 3.5rem; font-size: 1.2rem; } .testimonial-placeholder i { font-size: 6rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }

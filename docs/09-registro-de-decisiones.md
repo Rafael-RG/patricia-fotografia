@@ -116,6 +116,12 @@
 - **Decisión:** retirar el texto “Deslizá para descubrir” del hero para simplificar la composición.
 - **Restricción mantenida:** conservar “Imagen provisional” mientras existan recursos temporales sin reemplazar.
 
+## 2026-12-15 — Iconografía para categorías
+
+- **Tipo:** decisión visual / componente.
+- **Decisión:** recuperar la frase introductoria del portfolio y sumar iconos SVG lineales para las tres categorías: vestido para XV, dos anillos para Bodas y corazón/rostro de bebé para Etapas de la vida.
+- **Criterio:** mantener trazos sobrios, sin dependencias externas, con estados de foco y hover discretos.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
