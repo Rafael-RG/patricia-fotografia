@@ -144,6 +144,12 @@
 - **Decisión:** presentar el formulario como una tarjeta marfil (`#f2e9d8`) sobre fondo blanco, con campos blancos y bordes rectos, manteniendo una estética delicada y contemporánea.
 - **Contenido:** retirar la palabra “opcional” de teléfono, fecha y lugar; esos campos continúan siendo no obligatorios en la validación.
 
+## 2026-12-15 — Ajuste de jerarquía del CTA de contacto
+
+- **Tipo:** ajuste de contenido y escala visual.
+- **Decisión:** reemplazar el encabezado por “Me encantaría conocer tu historia” y “Hablemos de ese momento tan especial.”, usando una escala menor para la segunda frase.
+- **Interfaz:** adelgazar campos y botón para una presencia más delicada.
+
 ## 2026-12-15 — Primera versión del Portfolio
 
 - **Tipo:** avance / arquitectura de componentes.

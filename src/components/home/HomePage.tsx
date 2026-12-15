@@ -51,6 +51,6 @@ export function HomePage() {
 
     <section className="testimonials-section section-space"><div className="page-container testimonials-inner"><p className="eyebrow">Palabras de quienes confiaron</p><div className="testimonial-placeholder"><span>Los testimonios reales se incorporarán cuando estén disponibles.</span><i aria-hidden="true">“</i></div></div></section>
 
-    <section className="home-cta section-space"><div className="page-container home-cta-inner"><p className="eyebrow">Tu historia también merece un lugar</p><h2 className="section-title">Conversemos sobre lo que querés conservar.</h2><ContactForm /></div></section>
+    <section className="home-cta section-space"><div className="page-container home-cta-inner"><p className="eyebrow">Me encantaría conocer tu historia</p><h2 className="section-title">Hablemos de ese momento tan especial.</h2><ContactForm /></div></section>
   </>;
 }
