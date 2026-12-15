@@ -39,7 +39,6 @@ export function HomePage() {
 
     <section className="trajectory-section section-space">
       <div className="page-container trajectory-grid">
-        <div className="trajectory-number reveal-on-scroll"><span>desde</span><strong>2006</strong></div>
         <div className="trajectory-copy reveal-on-scroll"><p className="eyebrow">Trayectoria y continuidad</p><h2 className="section-title">{home.trajectoryTitle}</h2><p>{home.trajectoryDescription}</p><Link className="editorial-link" href="/sobre-mi">Sobre Patricia <span aria-hidden="true">↗</span></Link></div>
         <div className="trajectory-detail"><ProvisionalImage src={patriciaImage} alt="Patricia Idiartegaray con su cámara fotográfica" provisional={false} /></div>
       </div>

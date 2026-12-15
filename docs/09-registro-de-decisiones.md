@@ -156,6 +156,12 @@
 - **Decisión:** mover “desde 2006” por encima del bloque textual y reducir el tamaño del año para que la narrativa y el retrato de Patricia tengan mayor protagonismo.
 - **Responsive:** en celular el dato conserva su posición editorial antes del texto y la imagen continúa debajo.
 
+## 2026-12-15 — Simplificación de trayectoria
+
+- **Tipo:** ajuste de contenido.
+- **Decisión:** retirar por completo el indicador “desde 2006” de la composición visual; la trayectoria permanece comunicada en el texto editorial validado.
+- **Impacto:** el bloque queda más limpio y concentra la atención en la narrativa y el retrato.
+
 ## 2026-12-15 — Primera versión del Portfolio
 
 - **Tipo:** avance / arquitectura de componentes.
