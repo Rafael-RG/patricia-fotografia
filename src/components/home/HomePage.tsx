@@ -26,7 +26,7 @@ export function HomePage() {
 
     <section className="home-categories section-space">
       <div className="page-container">
-        <div className="section-heading-row"><div><p className="eyebrow">Portfolio</p><h2 className="section-title">Historias de celebración, amor y crecimiento.</h2></div><p className="section-aside">Tres formas de mirar aquello que queremos conservar.</p></div>
+        <div className="section-heading-row"><div><p className="eyebrow">Portfolio</p><h2 className="section-title">Historias de celebración, amor y crecimiento.</h2></div></div>
         <div className="mt-16"><PortfolioLinks /></div>
       </div>
     </section>
