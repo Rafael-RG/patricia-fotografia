@@ -1,3 +1,5 @@
-import { PlaceholderPage } from "@/components/pages/PlaceholderPage";
+import { notFound } from "next/navigation";
+import { PortfolioCategoryPage } from "@/components/portfolio/PortfolioCategoryPage";
+import { getPortfolioCategory } from "@/content/portfolio";
 export const metadata = { title: "Fotografía de XV años", description: "Fotografía de XV años con una mirada cercana y sensible." };
-export default function XvPage() { return <PlaceholderPage eyebrow="Portfolio · XV" title="La emoción de celebrar quién estás empezando a ser." description="Retratos, preparativos, detalles, celebración y momentos espontáneos. La selección fotográfica real se incorporará posteriormente." backHref="/portfolio" />; }
+export default function XvPage() { const category = getPortfolioCategory("xv"); if (!category) notFound(); return <PortfolioCategoryPage category={category} />; }

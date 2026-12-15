@@ -18,7 +18,7 @@ Obtener selección fotográfica, retrato, logotipo o confirmación de solución 
 
 ## Etapa 4 — Implementación incremental
 
-Construir primero layout y una página representativa; luego Inicio, Sobre mí, Portfolio, categorías, Servicios y Contacto. Incorporar accesibilidad, rendimiento y contenido real progresivamente.
+**Estado: Portfolio implementado en primera versión visual.** Se construyeron `/portfolio` y las páginas `/portfolio/xv`, `/portfolio/bodas` y `/portfolio/etapas-de-la-vida` con datos centralizados, layouts editoriales reutilizables, composiciones asimétricas, bloques inmersivos, navegación entre categorías y recursos provisionales identificados. Pendiente de validar dirección visual e incorporar la selección fotográfica definitiva.
 
 ## Etapa 5 — Revisión y preparación de publicación
 

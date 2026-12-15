@@ -129,6 +129,16 @@
 - **Impacto:** el footer deja de mostrar datos pendientes y facilita contacto directo desde cualquier página.
 - **Pendientes:** confirmar si se incorpora WhatsApp como canal independiente.
 
+## 2026-12-15 — Primera versión del Portfolio
+
+- **Tipo:** avance / arquitectura de componentes.
+- **Decisión:** implementar una página introductoria inmersiva y un sistema compartido para XV, Bodas y Etapas de la vida, alimentado desde `src/content/portfolio.ts`.
+- **Implementado:** hero fotográfico, frases superpuestas, mosaicos asimétricos, pausas editoriales, bloque preparado para dos perspectivas, navegación entre categorías y CTA de contacto.
+- **Recursos:** se utilizaron fotografías provisionales locales, siempre identificadas como tales; no se presentan como trabajos reales de Patricia.
+- **SEO y accesibilidad:** rutas descriptivas, metadatos existentes por categoría, encabezados semánticos, enlaces internos y textos alternativos.
+- **Comprobaciones:** lint, TypeScript y build de producción con Webpack correctos. El build Turbopack del entorno falló por una restricción de procesos/puertos al procesar CSS.
+- **Pendientes:** validar composición en desktop/tablet/celular, incorporar selección real, revisar textos SEO específicos y completar el formulario de contacto.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
