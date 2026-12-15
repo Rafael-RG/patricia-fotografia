@@ -168,6 +168,13 @@
 - **Decisión:** retirar “Fotografía desde 2006” del hero y eliminar el espacio superior asociado.
 - **Impacto:** el mensaje principal entra de forma más directa y limpia.
 
+## 2026-12-15 — Fondo fijo del hero
+
+- **Tipo:** decisión de movimiento / composición.
+- **Decisión:** fijar la primera imagen del Home como fondo del hero durante el desplazamiento en pantallas mayores a 800px.
+- **Responsive:** en celular se mantiene el desplazamiento normal de la imagen para preservar rendimiento y control táctil.
+- **Accesibilidad:** se conserva el texto alternativo de la imagen y el efecto no añade movimiento continuo.
+
 ## 2026-12-15 — Primera versión del Portfolio
 
 - **Tipo:** avance / arquitectura de componentes.

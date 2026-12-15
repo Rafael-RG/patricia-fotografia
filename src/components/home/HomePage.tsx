@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { CSSProperties } from "react";
 import { siteConfig } from "@/content/site";
 import { PortfolioLinks } from "@/components/pages/PortfolioLinks";
 import { ProvisionalImage } from "@/components/home/ProvisionalImage";
@@ -12,7 +13,7 @@ export function HomePage() {
   const { home } = siteConfig;
 
   return <>
-    <section className="home-hero">
+    <section className="home-hero" style={{ "--hero-background": `url(${weddingImage})` } as CSSProperties}>
       <div className="home-hero-image"><ProvisionalImage src={weddingImage} alt="Pareja en un momento de celebración" priority /></div>
       <div className="home-hero-shade" />
       <div className="page-container home-hero-content">
