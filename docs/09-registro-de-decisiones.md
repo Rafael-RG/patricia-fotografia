@@ -88,6 +88,14 @@
 - **Impacto:** composición más contenida, editorial y sofisticada sin incorporar colores nuevos ni modificar la dirección creativa documentada.
 - **Validación requerida:** sí; revisar desktop, tablet y celular en el dominio temporal.
 
+## 2026-12-15 — Simplificación del Home
+
+- **Tipo:** decisión de estructura.
+- **Contexto:** la sección intermedia “Una mirada cercana” agregaba un bloque de presentación con retrato provisional entre el hero y las categorías.
+- **Decisión:** eliminarla por completo para que el Home pase del hero directamente a la presentación del portfolio.
+- **Impacto:** recorrido inicial más directo, menor dependencia de fotografías provisorias y mayor concentración en las categorías de servicio.
+- **Pendientes:** revisar si la presentación personal se desarrolla posteriormente en `/sobre-mi` con material real validado.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.

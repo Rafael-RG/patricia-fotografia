@@ -6,7 +6,6 @@ import { ProvisionalNotice } from "@/components/ui/ProvisionalNotice";
 
 const weddingImage = "/photos/provisional/placeholder-wedding.jpg";
 const coupleImage = "/photos/provisional/placeholder-couple.jpg";
-const portraitImage = "/photos/provisional/placeholder-portrait.jpg";
 const detailImage = "/photos/provisional/placeholder-details.jpg";
 
 export function HomePage() {
@@ -24,16 +23,6 @@ export function HomePage() {
       </div>
       <p className="home-hero-vertical" aria-hidden="true">Patricia Idiartegaray · fotografía</p>
       <span className="scroll-mark" aria-hidden="true">Deslizá para descubrir</span>
-    </section>
-
-    <section className="home-intro page-container section-space">
-      <div className="home-intro-copy reveal-on-scroll">
-        <p className="eyebrow">Una mirada cercana</p>
-        <h2 className="section-title">{home.introTitle}</h2>
-        <p className="intro-lede">{home.introDescription}</p>
-        <Link className="editorial-link" href="/sobre-mi">Conocer la historia <span aria-hidden="true">↗</span></Link>
-      </div>
-      <div className="home-intro-portrait reveal-on-scroll"><ProvisionalImage src={portraitImage} alt="Retrato editorial provisional" /></div>
     </section>
 
     <section className="home-categories section-space">
