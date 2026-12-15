@@ -1,0 +1,2 @@
+type SectionIntroProps = { eyebrow: string; title: string; description: string };
+export function SectionIntro({ eyebrow, title, description }: SectionIntroProps) { return <div className="page-container section-space"><p className="eyebrow">{eyebrow}</p><h1 className="editorial-title mt-5 max-w-4xl text-toasted-brown">{title}</h1><p className="mt-8 max-w-2xl text-lg text-toasted-brown/85">{description}</p></div>; }

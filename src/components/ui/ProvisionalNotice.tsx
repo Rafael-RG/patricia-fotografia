@@ -1,0 +1,1 @@
+export function ProvisionalNotice() { return <div className="border-l-2 border-carmine bg-paper px-5 py-4 text-sm text-toasted-brown" role="note">Base visual provisional. El material fotográfico, el logotipo y los datos comerciales se incorporarán después de su validación.</div>; }

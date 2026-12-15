@@ -1,0 +1,72 @@
+# 09 — Registro de decisiones
+
+## 2026-12-14 — Consolidación inicial
+
+- **Estado del repositorio:** repositorio Git inicializado, sin commits locales y sin archivos de aplicación visibles. La rama local `main` no tiene un upstream remoto operativo (`origin/main` figura como gone).
+- **Decisión:** crear documentación permanente antes de programar.
+- **Decisión:** mantener tres categorías exactas: XV, Bodas y Etapas de la vida.
+- **Decisión:** no desarrollar interfaces ni publicar durante la primera tarea.
+- **Decisión:** centralizar tokens, contenidos, configuración y recursos reemplazables.
+- **Decisión:** no implementar sistema privado de entrega, autenticación, base de datos, MySQL ni Prisma inicialmente.
+- **Decisión:** usar recursos provisionales claramente identificados hasta contar con material real.
+- **Decisión:** respetar la identidad abierta; no diseñar un logotipo nuevo.
+- **Decisión:** documentar movimiento accesible, rendimiento, SEO básico y compatibilidad con Hostinger antes del despliegue.
+- **Decisión:** tratar el SEO y el posicionamiento orgánico como prioridad estratégica transversal, desde la arquitectura y los contenidos hasta la publicación y medición.
+
+## Pendientes de validación
+
+- Arquitectura definitiva y jerarquía de páginas.
+- Selección fotográfica y recursos de portada.
+- Logotipo y uso concreto del San Antonio.
+- Formulario de contacto.
+- Datos de contacto, dominio y Hostinger.
+- Testimonios y textos finales.
+- Técnica concreta de revelado/parallax y biblioteca de movimiento, si fuera necesaria.
+- Públicos, intención de búsqueda, palabras clave, ciudad/zona de servicio y datos para SEO local.
+- Herramientas de medición disponibles, incluyendo Search Console y analítica.
+
+## 2026-12-14 — Fundación técnica inicial
+
+- **Tipo:** avance.
+- **Contexto:** inicio de la primera etapa de implementación.
+- **Decisión o hallazgo:** se inicializó Next.js 16.5.1 con App Router, TypeScript, Tailwind CSS 4 y ESLint.
+- **Impacto:** el repositorio queda preparado para desarrollar interfaces modulares y escalables.
+- **Validación requerida:** no.
+- **Implementado:** tokens cromáticos centralizados, Manrope 400/600, Zilla Slab para titulares, estilos globales responsive, navegación, header, footer, configuración centralizada y rutas de la arquitectura.
+- **SEO y accesibilidad:** metadatos por página, Open Graph base, `robots.txt` no indexable, `sitemap.xml`, HTML semántico, skip link, foco visible y `prefers-reduced-motion`.
+- **Recursos:** se creó `public/photos/` con instrucciones para incorporar fotografías optimizadas.
+- **Comprobaciones:** `npm run lint`, `npm run build`, respuestas HTTP `200` en `/` y `/portfolio/bodas`, y verificación de `robots.txt`.
+- **Pendientes:** reemplazar contenidos provisionales, incorporar fotografías y logotipo validados, completar textos, datos de contacto, SEO local, formulario y verificar la estrategia de despliegue en Hostinger.
+
+## 2026-12-14 — Primera dirección visual del Home
+
+- **Tipo:** avance / decisión visual.
+- **Contexto:** desarrollo de la primera versión visual de la página de inicio.
+- **Decisión o hallazgo:** se reemplazó el placeholder inicial por una experiencia editorial de página completa, con hero fotográfico, bloques asimétricos, espacios de contemplación, revelado vinculado al scroll y acentos carmín.
+- **Impacto:** el Home ya expresa tiempo, memoria, vínculos y celebración sin utilizar una estructura de landing tecnológica ni una grilla repetitiva.
+- **Implementado:** presentación de Patricia, categorías XV/Bodas/Etapas de la vida, sección inmersiva, trayectoria desde 2006, diferencial de dos fotógrafos, espacio para testimonios, CTA y footer.
+- **Recursos provisionales:** cuatro imágenes locales en `public/photos/provisional/`, marcadas visualmente y documentadas como temporales. No representan trabajos de Patricia.
+- **Responsive:** se incorporaron ajustes específicos para desktop, tablet y celular, incluyendo escalas tipográficas, composición de imágenes, navegación y alturas de secciones.
+- **Movimiento:** se incorporó revelado sutil basado en scroll y deriva lenta del hero, con fallback y respeto de `prefers-reduced-motion`.
+- **Validación requerida:** sí. Revisar dirección de arte, selección real de fotografías, tono de textos, comportamiento del revelado, proporciones de imágenes y contenido de los diferenciales.
+- **Limitación de comprobación:** el host de navegador automatizado no estuvo disponible para una inspección visual interactiva en tres anchos; lint, build, assets locales y estructura responsive sí fueron verificados.
+
+## 2026-12-14 — Preparación de despliegue
+
+- **Tipo:** avance / pendiente externo.
+- **Contexto:** inicio de la etapa de configuración y despliegue en entorno temporal.
+- **Hallazgo:** el repositorio tiene remoto exclusivo `Rafael-RG/patricia-fotografia`, pero aún no tiene commits locales ni publicados.
+- **Decisión:** conservar la aplicación como Next.js Node.js y no forzar exportación estática hasta comprobar la compatibilidad real del plan de Hostinger.
+- **Implementado:** `.env.example`, requisito mínimo de Node.js `>=20.9.0` y `docs/10-despliegue-hostinger.md`.
+- **Comprobación externa:** la cuenta de Hostinger está autenticada y contiene sitios existentes; se evitó modificar dominios o proyectos ajenos. El flujo abierto correspondía a `buroagencia.com` y fue cancelado.
+- **Pendientes:** seleccionar dominio temporal exclusivo, confirmar plan y soporte Node.js, conectar GitHub, configurar auto-deploy, realizar push inicial, probar HTTPS y comprobar el sitio online.
+
+## Formato para futuras entradas
+
+### [AAAA-MM-DD] — [Título]
+
+- **Tipo:** decisión / avance / problema / pendiente.
+- **Contexto:**
+- **Decisión o hallazgo:**
+- **Impacto:**
+- **Validación requerida:** sí/no.
