@@ -60,7 +60,7 @@ p { margin: 0; }
 .immersive-scroll-content .eyebrow { color: var(--color-warm-sand); }
 .immersive-scroll-content blockquote { max-width: 48rem; margin-top: 1.5rem; font-family: var(--font-zilla-slab), serif; font-size: clamp(2.15rem, 4.2vw, 4.6rem); font-style: italic; line-height: 1; }
 .immersive-caption { margin-top: 2rem; color: rgba(242, 233, 216, .75); font-size: .85rem; letter-spacing: .08em; }
-.trajectory-section { background: var(--color-warm-sand); }
+.trajectory-section { background: var(--color-paper); }
 .trajectory-grid { display: grid; grid-template-columns: .7fr 1.2fr .7fr; align-items: center; gap: clamp(2rem, 7vw, 7rem); }
 .trajectory-number { display: flex; flex-direction: column; color: var(--color-toasted-brown); }
 .trajectory-number span { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; }

@@ -96,6 +96,13 @@
 - **Impacto:** recorrido inicial más directo, menor dependencia de fotografías provisorias y mayor concentración en las categorías de servicio.
 - **Pendientes:** revisar si la presentación personal se desarrolla posteriormente en `/sobre-mi` con material real validado.
 
+## 2026-12-15 — Ajuste de sección de trayectoria
+
+- **Tipo:** decisión visual / recurso pendiente.
+- **Contexto:** se solicitó una sección de trayectoria con fondo blanco y el reemplazo de la imagen floral provisional por un retrato real de Patricia.
+- **Decisión:** aplicar el fondo blanco cálido existente (`--color-paper`) y mantener pendiente el cambio de imagen hasta recibir el archivo original del retrato.
+- **Pendientes:** incorporar la fotografía real, actualizar el texto alternativo y retirar la etiqueta de imagen provisional cuando el archivo esté validado.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
