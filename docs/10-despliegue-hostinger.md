@@ -2,7 +2,7 @@
 
 ## Estado actual
 
-**Preparación local completada. Despliegue online pendiente de confirmación manual en Hostinger.**
+**Configuración vinculada; primer build fallido y corrección lista para redeploy.**
 
 El repositorio tiene un remoto exclusivo para este proyecto:
 
@@ -11,7 +11,7 @@ El repositorio tiene un remoto exclusivo para este proyecto:
 - **Framework:** Next.js 16.5.1 con App Router
 - **Build:** aplicación Node.js, no exportación estática por defecto
 
-El commit inicial `eacc1b3` ya fue publicado en `origin/main`. Todavía no se confirmó el plan de Hostinger, la disponibilidad de Node.js ni la modalidad de despliegue desde GitHub.
+El commit inicial `eacc1b3` ya fue publicado en `origin/main`. Hostinger confirmó la importación desde GitHub y detectó Node.js `20.x` para el sitio temporal.
 
 ## Estrategia recomendada
 
@@ -21,24 +21,24 @@ No se recomienda convertir a exportación estática sin verificar antes el impac
 
 ## Configuración técnica prevista
 
-Estos valores deben confirmarse en el panel de Hostinger antes de guardarlos:
+Estos valores quedaron configurados o detectados en el panel de Hostinger:
 
 | Parámetro | Valor previsto | Estado |
 |---|---|---|
 | Repositorio | `Rafael-RG/patricia-fotografia` | Confirmado localmente |
 | Rama | `main` | Confirmada; commit inicial publicado |
 | Framework | Next.js | Confirmado |
-| Node.js | `20.9.0` o superior compatible con Hostinger | Pendiente de confirmar en el plan |
+| Node.js | `20.x` | Detectado en Hostinger |
 | Directorio raíz | raíz del repositorio | Previsto |
 | Instalación | `npm ci` | Previsto |
 | Compilación | `npm run build` | Confirmado en local |
 | Inicio | `npm start` | Previsto para aplicación Node.js |
-| Directorio de salida | no corresponde en modo Node.js | Pendiente de confirmar |
-| Variable pública | `NEXT_PUBLIC_SITE_URL` | Pendiente; usar URL temporal al crearla |
+| Directorio de salida | `.next` | Predeterminado de Next.js; revisar tras el redeploy |
+| Variable pública | `NEXT_PUBLIC_SITE_URL` | Configurada con `https://dazzling-greenyellow-snake-90.hostingersite.com` |
 
 ## Dominio temporal
 
-No se seleccionó ningún dominio temporal todavía. En la revisión del panel aparecieron dominios temporales asociados a otros sitios; no se reutilizarán ni se modificarán.
+El flujo asignó el dominio temporal exclusivo `dazzling-greenyellow-snake-90.hostingersite.com`. No se modificaron dominios ni sitios ajenos.
 
 La dirección temporal deberá crearse o asignarse desde el flujo específico de un nuevo sitio para Patricia. No contratar un dominio, modificar DNS existentes ni conectar un dominio de otro proyecto.
 
@@ -63,7 +63,7 @@ El proyecto ya incluye:
 5. Confirmar que Hostinger detecte el push y ejecute la nueva compilación.
 6. Revisar la URL temporal y los logs de despliegue.
 
-La activación del despliegue automático depende de que la opción GitHub/auto-deploy esté disponible para el plan.
+La activación del despliegue automático depende de que la opción GitHub/auto-deploy esté disponible para el plan y todavía no fue validada.
 
 ## Variables de entorno
 
@@ -90,10 +90,12 @@ Cuando Patricia apruebe el sitio:
 
 ## Limitaciones y pendientes
 
-- Plan de Hostinger y soporte de Node.js no confirmados.
-- Dominio temporal todavía no seleccionado.
-- Integración GitHub–Hostinger todavía no configurada.
-- El commit inicial ya está publicado en GitHub; falta comprobar que Hostinger pueda consumirlo.
-- No se ejecutó una prueba de despliegue ni de auto-deploy.
+- Plan exacto de Hostinger no documentado; Node.js 20.x e integración inicial sí fueron detectados.
+- Dominio temporal asignado: `dazzling-greenyellow-snake-90.hostingersite.com`.
+- Integración GitHub–Hostinger configurada para el primer intento.
+- El commit inicial ya está publicado en GitHub y Hostinger consumió correctamente el repositorio.
+- El primer build falló en `globals.css` con `ECONNREFUSED 127.0.0.1` al crear procesos de Turbopack para PostCSS.
+- Se añadió `experimental.turbopackPluginRuntimeStrategy = "workerThreads"` en `next.config.ts`, siguiendo la recomendación del propio error de Hostinger. Reintentar con Node.js 20.x.
+- El build local con Node.js 26 puede mostrar la limitación equivalente del entorno; la estrategia está orientada al Node.js 20.x configurado en Hostinger.
 - No se configuró protección adicional de acceso.
 - No se incorporaron credenciales ni secretos.

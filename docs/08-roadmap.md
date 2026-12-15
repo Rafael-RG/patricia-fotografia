@@ -26,7 +26,7 @@ Auditoría SEO técnica y de contenidos; pruebas responsive, teclado, contraste,
 
 ## Etapa 6 — Despliegue
 
-**Estado: preparación local completada; despliegue pendiente.** El commit inicial ya fue publicado en GitHub. Falta verificar el plan de Hostinger, configurar una aplicación Node.js y dominio temporal exclusivo, vincular GitHub, probar build/HTTPS/rutas/recursos, documentar el flujo de actualización y activar indexación solo con aprobación explícita.
+**Estado: primer intento ejecutado; corrección técnica pendiente de redeploy.** Hostinger quedó vinculado a `Rafael-RG/patricia-fotografia`, rama `main`, en el temporal `dazzling-greenyellow-snake-90.hostingersite.com`. El primer build falló porque el sandbox de Hostinger no pudo conectar los procesos secundarios de Turbopack por loopback. Se incorporó la estrategia `workerThreads` en Next.js; falta publicar la corrección y reintentar el despliegue, además de probar HTTPS, rutas y recursos.
 
 ## Fuera de esta fase
 

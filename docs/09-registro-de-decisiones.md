@@ -62,6 +62,14 @@
 - **Estado del repositorio:** commit inicial `eacc1b3` publicado en `origin/main`.
 - **Pendientes:** seleccionar dominio temporal exclusivo, confirmar plan y soporte Node.js, conectar GitHub, configurar auto-deploy, probar HTTPS y comprobar el sitio online.
 
+## 2026-12-14 — Primer build en Hostinger y ajuste de Turbopack
+
+- **Tipo:** problema / decisión técnica / pendiente.
+- **Hallazgo:** Hostinger consumió correctamente `Rafael-RG/patricia-fotografia` en `main`, pero el build falló al procesar `src/app/globals.css` porque los procesos de Turbopack no pudieron conectarse por loopback (`ECONNREFUSED 127.0.0.1`).
+- **Decisión:** configurar `experimental.turbopackPluginRuntimeStrategy: "workerThreads"` en `next.config.ts`, usando la recomendación incluida en el log de Hostinger y el Node.js 20.x detectado en ese entorno.
+- **Estado:** corrección local lista; falta publicar el commit y reintentar el build en `dazzling-greenyellow-snake-90.hostingersite.com`.
+- **Validación requerida:** sí; comprobar build, runtime, HTTPS, rutas, assets, robots y que la indexación permanezca bloqueada.
+
 ## Formato para futuras entradas
 
 ### [AAAA-MM-DD] — [Título]
