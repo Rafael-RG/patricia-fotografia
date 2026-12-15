@@ -2,6 +2,7 @@ import Link from "next/link";
 import { siteConfig } from "@/content/site";
 import { PortfolioLinks } from "@/components/pages/PortfolioLinks";
 import { ProvisionalImage } from "@/components/home/ProvisionalImage";
+import { ContactForm } from "@/components/home/ContactForm";
 
 const weddingImage = "/photos/provisional/placeholder-wedding.jpg";
 const coupleImage = "/photos/provisional/placeholder-couple.jpg";
@@ -50,6 +51,6 @@ export function HomePage() {
 
     <section className="testimonials-section section-space"><div className="page-container testimonials-inner"><p className="eyebrow">Palabras de quienes confiaron</p><div className="testimonial-placeholder"><span>Los testimonios reales se incorporarán cuando estén disponibles.</span><i aria-hidden="true">“</i></div></div></section>
 
-    <section className="home-cta section-space"><div className="page-container home-cta-inner"><p className="eyebrow">Tu historia también merece un lugar</p><h2 className="section-title">Conversemos sobre lo que querés conservar.</h2><Link className="cta-button" href="/contacto">Realizar una consulta <span aria-hidden="true">↗</span></Link></div></section>
+    <section className="home-cta section-space"><div className="page-container home-cta-inner"><p className="eyebrow">Tu historia también merece un lugar</p><h2 className="section-title">Conversemos sobre lo que querés conservar.</h2><ContactForm /></div></section>
   </>;
 }

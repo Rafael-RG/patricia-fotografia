@@ -129,6 +129,15 @@
 - **Impacto:** el footer deja de mostrar datos pendientes y facilita contacto directo desde cualquier página.
 - **Pendientes:** confirmar si se incorpora WhatsApp como canal independiente.
 
+## 2026-12-15 — Formulario de contacto preparado para SMTP
+
+- **Tipo:** avance técnico / decisión de infraestructura.
+- **Decisión:** utilizar un Route Handler de Next.js con Nodemailer y preparar SMTP de Hostinger mediante variables de entorno privadas.
+- **Implementado:** formulario en el CTA del Home, validación cliente/servidor, `Reply-To` validado, honeypot, límite temporal básico anti-abuso y respuestas explícitas cuando SMTP no está configurado.
+- **Seguridad:** no se incorporan credenciales al repositorio, no se exponen secretos al frontend y no se registran datos personales innecesariamente.
+- **Compatibilidad:** el despliegue actual usa aplicación Node.js 20.x en Hostinger, compatible con Next.js y Route Handlers según la documentación de Hostinger; la salida SMTP debe validarse con una cuenta real.
+- **Pendientes:** crear la cuenta de correo profesional cuando exista el dominio definitivo, cargar variables en Hostinger, probar entrega y completar SPF, DKIM y DMARC.
+
 ## 2026-12-15 — Primera versión del Portfolio
 
 - **Tipo:** avance / arquitectura de componentes.
