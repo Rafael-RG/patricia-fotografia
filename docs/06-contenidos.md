@@ -32,7 +32,7 @@ El contenido debe combinar el lenguaje natural de Patricia con términos que sus
 - Pares de imágenes de un mismo instante desde dos perspectivas.
 - Fotografías de una misma persona en distintas etapas.
 - Testimonios.
-- WhatsApp, correo y redes definitivos.
+- Datos de contacto adicionales o canal de WhatsApp, si correspondiera.
 - Dominio.
 - Configuración de Hostinger.
 

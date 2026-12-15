@@ -122,6 +122,13 @@
 - **Decisión:** recuperar la frase introductoria del portfolio y sumar iconos SVG lineales para las tres categorías: vestido para XV, dos anillos para Bodas y corazón/rostro de bebé para Etapas de la vida.
 - **Criterio:** mantener trazos sobrios, sin dependencias externas, con estados de foco y hover discretos.
 
+## 2026-12-15 — Datos de contacto en footer
+
+- **Tipo:** contenido confirmado / accesibilidad.
+- **Decisión:** centralizar teléfono, correo e Instagram en `src/content/site.ts` y mostrarlos en el footer mediante enlaces funcionales e íconos SVG accesibles.
+- **Impacto:** el footer deja de mostrar datos pendientes y facilita contacto directo desde cualquier página.
+- **Pendientes:** confirmar si se incorpora WhatsApp como canal independiente.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
