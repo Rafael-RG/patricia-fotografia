@@ -16,7 +16,6 @@ export function HomePage() {
       <div className="home-hero-image"><ProvisionalImage src={weddingImage} alt="Pareja en un momento de celebración" priority /></div>
       <div className="home-hero-shade" />
       <div className="page-container home-hero-content">
-        <p className="eyebrow home-eyebrow">{home.heroKicker}</p>
         <h1>{home.heroTitle}</h1>
         <p className="home-hero-description">{home.heroDescription}</p>
         <Link className="editorial-link editorial-link-light" href="/portfolio">Ver el portfolio <span aria-hidden="true">↗</span></Link>

@@ -162,6 +162,12 @@
 - **Decisión:** retirar por completo el indicador “desde 2006” de la composición visual; la trayectoria permanece comunicada en el texto editorial validado.
 - **Impacto:** el bloque queda más limpio y concentra la atención en la narrativa y el retrato.
 
+## 2026-12-15 — Simplificación del hero
+
+- **Tipo:** ajuste de contenido.
+- **Decisión:** retirar “Fotografía desde 2006” del hero y eliminar el espacio superior asociado.
+- **Impacto:** el mensaje principal entra de forma más directa y limpia.
+
 ## 2026-12-15 — Primera versión del Portfolio
 
 - **Tipo:** avance / arquitectura de componentes.

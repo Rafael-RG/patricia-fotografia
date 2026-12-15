@@ -8,7 +8,6 @@ export const siteConfig = {
   navigation: [{ label: "Inicio", href: "/" }, { label: "Sobre mí", href: "/sobre-mi" }, { label: "Portfolio", href: "/portfolio" }, { label: "Servicios", href: "/servicios" }, { label: "Contacto", href: "/contacto" }],
   portfolioCategories: [{ slug: "xv", label: "XV", description: "Retratos, preparativos, celebración y emoción." }, { slug: "bodas", label: "Bodas", description: "Parejas, ceremonia, vínculos y momentos espontáneos." }, { slug: "etapas-de-la-vida", label: "Etapas de la vida", description: "Bebés, primer añito, bautismos y embarazo." }],
   home: {
-    heroKicker: "Fotografía desde 2006",
     heroTitle: "Los momentos que atesoramos, para conservarlos en el tiempo.",
     heroDescription: "XV años, bodas y etapas de la vida fotografiadas con sensibilidad, cercanía y compromiso.",
     introTitle: "Cada historia merece ser recordada.",

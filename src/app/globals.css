@@ -38,8 +38,7 @@ p { margin: 0; }
 .home-hero-image img { transform: scale(1.03); animation: slow-drift 14s ease-out both; filter: saturate(.68) sepia(.22) brightness(.72); }
 .home-hero-shade { background: linear-gradient(90deg, rgba(36, 22, 16, .78) 0%, rgba(36, 22, 16, .35) 55%, rgba(36, 22, 16, .1) 100%); }
 .home-hero-content { position: relative; z-index: 2; display: flex; min-height: min(52rem, 92vh); max-width: 90rem; flex-direction: column; justify-content: flex-end; padding-bottom: clamp(4rem, 10vw, 9rem); }
-.home-eyebrow { color: var(--color-warm-sand); }
-.home-hero h1 { max-width: 58rem; margin-top: 1.5rem; font-size: clamp(2.8rem, 5.8vw, 6.2rem); letter-spacing: -.02em; }
+.home-hero h1 { max-width: 58rem; margin-top: 0; font-size: clamp(2.8rem, 5.8vw, 6.2rem); letter-spacing: -.02em; }
 .home-hero-description { max-width: 30rem; margin-top: 2rem; color: rgba(242, 233, 216, .86); font-size: clamp(1.05rem, 2vw, 1.35rem); }
 .editorial-link { display: inline-flex; width: fit-content; gap: .8rem; margin-top: 2.5rem; border-bottom: 1px solid var(--color-toasted-brown); padding-bottom: .45rem; color: var(--color-toasted-brown); font-size: .85rem; font-weight: 600; transition: gap .25s ease, color .25s ease; }
 .editorial-link:hover { gap: 1.2rem; color: var(--color-carmine); }
