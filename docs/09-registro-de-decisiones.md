@@ -138,6 +138,12 @@
 - **Compatibilidad:** el despliegue actual usa aplicación Node.js 20.x en Hostinger, compatible con Next.js y Route Handlers según la documentación de Hostinger; la salida SMTP debe validarse con una cuenta real.
 - **Pendientes:** crear la cuenta de correo profesional cuando exista el dominio definitivo, cargar variables en Hostinger, probar entrega y completar SPF, DKIM y DMARC.
 
+## 2026-12-15 — Refinamiento visual del formulario
+
+- **Tipo:** decisión visual / accesibilidad de contenido.
+- **Decisión:** presentar el formulario como una tarjeta marfil (`#f2e9d8`) sobre fondo blanco, con campos blancos y bordes rectos, manteniendo una estética delicada y contemporánea.
+- **Contenido:** retirar la palabra “opcional” de teléfono, fecha y lugar; esos campos continúan siendo no obligatorios en la validación.
+
 ## 2026-12-15 — Primera versión del Portfolio
 
 - **Tipo:** avance / arquitectura de componentes.
