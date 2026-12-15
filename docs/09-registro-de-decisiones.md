@@ -80,6 +80,14 @@
 
 ## Formato para futuras entradas
 
+## 2026-12-15 — Ajuste de sobriedad visual
+
+- **Tipo:** decisión visual / refinamiento.
+- **Contexto:** la primera versión presentaba titulares demasiado grandes y una presencia cromática percibida como infantil.
+- **Decisión:** reducir la escala de titulares y citas, usar marrón tostado y marfil como base, reservar el carmín para estados puntuales y reemplazar el fondo carmín del CTA por marrón tostado.
+- **Impacto:** composición más contenida, editorial y sofisticada sin incorporar colores nuevos ni modificar la dirección creativa documentada.
+- **Validación requerida:** sí; revisar desktop, tablet y celular en el dominio temporal.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
