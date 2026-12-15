@@ -22,7 +22,6 @@ export function HomePage() {
         <Link className="editorial-link editorial-link-light" href="/portfolio">Ver el portfolio <span aria-hidden="true">↗</span></Link>
       </div>
       <p className="home-hero-vertical" aria-hidden="true">Patricia Idiartegaray · fotografía</p>
-      <span className="scroll-mark" aria-hidden="true">Deslizá para descubrir</span>
     </section>
 
     <section className="home-categories section-space">
