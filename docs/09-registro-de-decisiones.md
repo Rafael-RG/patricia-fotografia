@@ -103,6 +103,13 @@
 - **Decisión:** aplicar el fondo blanco cálido existente (`--color-paper`) y mantener pendiente el cambio de imagen hasta recibir el archivo original del retrato.
 - **Pendientes:** incorporar la fotografía real, actualizar el texto alternativo y retirar la etiqueta de imagen provisional cuando el archivo esté validado.
 
+## 2026-12-15 — Incorporación del retrato de Patricia
+
+- **Tipo:** avance / contenido validado.
+- **Decisión:** reemplazar la imagen floral provisional de la sección de trayectoria por `public/photos/patricia.jpg`.
+- **Accesibilidad y SEO:** se incorporó texto alternativo descriptivo y se retiró la etiqueta visible de recurso provisional para esta imagen.
+- **Pendientes:** validar encuadre final y optimización fotográfica antes de la publicación definitiva.
+
 ## 2026-12-15 — Limpieza de indicación de scroll
 
 - **Tipo:** ajuste de interfaz.

@@ -6,7 +6,7 @@ import { ProvisionalNotice } from "@/components/ui/ProvisionalNotice";
 
 const weddingImage = "/photos/provisional/placeholder-wedding.jpg";
 const coupleImage = "/photos/provisional/placeholder-couple.jpg";
-const detailImage = "/photos/provisional/placeholder-details.jpg";
+const patriciaImage = "/photos/patricia.jpg";
 
 export function HomePage() {
   const { home } = siteConfig;
@@ -41,7 +41,7 @@ export function HomePage() {
       <div className="page-container trajectory-grid">
         <div className="trajectory-number reveal-on-scroll"><span>desde</span><strong>2006</strong></div>
         <div className="trajectory-copy reveal-on-scroll"><p className="eyebrow">Trayectoria y continuidad</p><h2 className="section-title">{home.trajectoryTitle}</h2><p>{home.trajectoryDescription}</p><Link className="editorial-link" href="/sobre-mi">Sobre Patricia <span aria-hidden="true">↗</span></Link></div>
-        <div className="trajectory-detail"><ProvisionalImage src={detailImage} alt="Detalle floral provisional" /></div>
+        <div className="trajectory-detail"><ProvisionalImage src={patriciaImage} alt="Patricia Idiartegaray con su cámara fotográfica" provisional={false} /></div>
       </div>
     </section>
 
