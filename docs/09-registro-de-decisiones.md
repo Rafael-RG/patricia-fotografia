@@ -150,6 +150,12 @@
 - **Decisión:** reemplazar el encabezado por “Me encantaría conocer tu historia” y “Hablemos de ese momento tan especial.”, usando una escala menor para la segunda frase.
 - **Interfaz:** adelgazar campos y botón para una presencia más delicada.
 
+## 2026-12-15 — Reequilibrio de trayectoria
+
+- **Tipo:** ajuste de composición.
+- **Decisión:** mover “desde 2006” por encima del bloque textual y reducir el tamaño del año para que la narrativa y el retrato de Patricia tengan mayor protagonismo.
+- **Responsive:** en celular el dato conserva su posición editorial antes del texto y la imagen continúa debajo.
+
 ## 2026-12-15 — Primera versión del Portfolio
 
 - **Tipo:** avance / arquitectura de componentes.
