@@ -146,6 +146,49 @@ p { margin: 0; }
 .faq-list summary span { color: var(--color-toasted-brown); font-family: var(--font-manrope), sans-serif; font-size: 1.35rem; font-weight: 400; transition: transform .2s ease; }
 .faq-list details[open] summary span { transform: rotate(45deg); }
 .faq-list details p { max-width: 48rem; padding: 0 3rem 1rem 0; color: color-mix(in srgb, var(--color-toasted-brown) 82%, transparent); font-size: .84rem; line-height: 1.5; }
+.about-personal { background: var(--color-ivory-warm); }
+.about-personal-grid { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: clamp(3rem, 9vw, 9rem); }
+.about-copy > h1, .about-copy > h2 { color: var(--color-toasted-brown); }
+.about-copy > h1 { margin-top: 1.25rem; }
+.about-copy > h2 { margin-top: 1.25rem; }
+.about-copy > p:not(.eyebrow) { max-width: 38rem; margin-top: 1.5rem; color: color-mix(in srgb, var(--color-toasted-brown) 84%, transparent); font-size: 1.02rem; }
+.about-personal-image { width: min(100%, 24rem); aspect-ratio: 4 / 5; justify-self: end; transform: rotate(2deg); }
+.about-personal-image .provisional-image { min-height: 0; }
+.about-trajectory { background: #fff; }
+.about-trajectory-grid { display: grid; grid-template-columns: .8fr 1.2fr; align-items: center; gap: clamp(3rem, 8vw, 8rem); }
+.about-year { color: var(--color-toasted-brown); font-family: var(--font-zilla-slab), serif; font-size: clamp(7rem, 18vw, 14rem); line-height: .8; letter-spacing: -.08em; }
+.about-continuity { background: var(--color-paper); }
+.about-continuity-copy { max-width: 42rem; }
+.continuity-diptych { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 4rem; }
+.continuity-diptych figure { position: relative; min-height: 22rem; margin: 0; overflow: hidden; }
+.continuity-diptych figure:nth-child(2) { margin-top: 5rem; }
+.continuity-diptych figcaption { position: absolute; right: 1rem; bottom: 1rem; left: 1rem; z-index: 1; color: var(--color-ivory-warm); font-size: .8rem; }
+.continuity-diptych-pending { gap: 1px; background: color-mix(in srgb, var(--color-toasted-brown) 25%, transparent); }
+.continuity-diptych-pending > div { display: flex; min-height: 18rem; flex-direction: column; justify-content: flex-end; background: var(--color-ivory-warm); padding: 1.5rem; }
+.continuity-diptych-pending span { color: var(--color-toasted-brown); font-family: var(--font-zilla-slab), serif; font-size: 1.6rem; }
+.continuity-diptych-pending p { margin-top: .5rem; color: color-mix(in srgb, var(--color-toasted-brown) 68%, transparent); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; }
+.about-philosophy { position: relative; min-height: 72vh; overflow: hidden; background: var(--color-toasted-brown); color: var(--color-ivory-warm); }
+.about-philosophy-image, .about-philosophy-overlay { position: absolute; inset: 0; }
+.about-philosophy-image .provisional-image { min-height: 100%; }
+.about-philosophy-image img { filter: saturate(.58) sepia(.2) brightness(.7); }
+.about-philosophy-overlay { background: rgba(43, 28, 20, .48); }
+.about-philosophy-content { position: relative; z-index: 1; display: flex; min-height: 72vh; max-width: 58rem; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+.about-philosophy-content .eyebrow { color: var(--color-warm-sand); }
+.about-philosophy-content h2 { max-width: 45rem; margin-top: 1.5rem; font-family: var(--font-zilla-slab), serif; font-size: clamp(3rem, 6vw, 6.5rem); font-style: italic; line-height: .95; }
+.about-philosophy-content > p:last-child { max-width: 34rem; margin-top: 2rem; color: rgba(242, 233, 216, .86); font-size: 1.05rem; }
+.about-formation { background: var(--color-paper); }
+.about-formation-grid, .about-team-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(3rem, 8vw, 8rem); }
+.about-formation ul { display: grid; gap: .5rem; margin: 2rem 0 0; padding: 0; list-style: none; color: var(--color-toasted-brown); font-size: .95rem; }
+.about-formation li { border-top: 1px solid color-mix(in srgb, var(--color-toasted-brown) 30%, transparent); padding-top: .75rem; }
+.about-formation-image { aspect-ratio: 4 / 3; }
+.about-formation-image .provisional-image, .about-team-image .provisional-image { min-height: 100%; }
+.about-team { background: var(--color-ivory-warm); }
+.about-team-image { width: 100%; aspect-ratio: 4 / 3; }
+.about-closing { background: #fff; }
+.about-closing-inner { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.about-closing-inner h2 { max-width: 42rem; margin-top: 1rem; color: var(--color-toasted-brown); }
+.about-closing-inner > div { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; }
+.about-closing-secondary { color: var(--color-toasted-brown); }
 .portfolio-category-stack { display: grid; gap: 1px; background: var(--color-ivory-warm); }
 .portfolio-story { position: relative; min-height: 72vh; overflow: hidden; color: var(--color-ivory-warm); }
 .portfolio-story-image, .portfolio-story-shade { position: absolute; inset: 0; }
@@ -197,6 +240,7 @@ p { margin: 0; }
 @keyframes slow-drift { from { transform: scale(1.03); } to { transform: scale(1.1); } }
 @supports not (animation-timeline: view()) { .reveal-on-scroll { animation: none; } }
 @media (max-width: 800px) { .home-hero { min-height: 42rem; } .home-hero-content { min-height: 42rem; padding-bottom: 6rem; } .home-hero-vertical { display: none; } .trajectory-grid { grid-template-columns: 1fr; } .trajectory-detail { width: min(65vw, 18rem); margin-top: 1rem; justify-self: center; } .section-heading-row { grid-template-columns: 1fr; gap: 1.5rem; } .section-aside { justify-self: start; } .perspectives-grid { min-height: 35rem; margin-top: 4rem; } .perspective-image-main { left: 0; width: 68%; } .perspective-image-detail { right: 0; width: 48%; } .perspective-caption { bottom: -2.5rem; } }
+@media (max-width: 800px) { .about-personal-grid, .about-trajectory-grid, .about-formation-grid, .about-team-grid { grid-template-columns: 1fr; gap: 3rem; } .about-personal-image { width: min(70vw, 20rem); justify-self: center; } .about-year { font-size: clamp(6rem, 28vw, 10rem); } .about-trajectory-grid { gap: 2rem; } .continuity-diptych { grid-template-columns: 1fr; gap: .75rem; } .continuity-diptych figure:nth-child(2) { margin-top: 0; } .continuity-diptych-pending > div { min-height: 12rem; } .about-philosophy, .about-philosophy-content { min-height: 62vh; } .about-philosophy-content h2 { font-size: clamp(2.8rem, 12vw, 4.4rem); } .about-team-image { order: 2; } .about-team-grid > .about-copy { order: 1; } }
 @media (max-width: 800px) { .home-services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 1rem; margin-top: 3rem; } .home-service h3 { font-size: .85rem; } .home-service p { font-size: .78rem; } }
 @media (min-width: 801px) { .home-hero { background-image: var(--hero-background); background-attachment: fixed; background-position: center; background-size: cover; } .home-hero-image { opacity: 0; } .immersive-scroll-section::before { background-attachment: fixed; } .immersive-scroll-image { opacity: 0; } }
 @media (min-width: 801px) { .portfolio-category-stack { grid-template-columns: repeat(3, minmax(0, 1fr)); } .portfolio-story, .portfolio-story-content { min-height: min(42rem, 58vw); } .portfolio-story-content { padding-bottom: 3rem; } .portfolio-story-content h2 { font-size: clamp(2.6rem, 4.5vw, 4.8rem); } }

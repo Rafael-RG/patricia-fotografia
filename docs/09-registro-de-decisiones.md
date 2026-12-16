@@ -361,6 +361,15 @@
 - **Recursos:** la selección actual combina imágenes provisionales generadas y recursos locales; deberá reemplazarse por fotografías definitivas validadas.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Página Sobre mí
+
+- **Tipo:** avance de página editorial.
+- **Decisión:** implementar `/sobre-mi` con presentación personal, trayectoria desde 2006, continuidad con familias, filosofía fotográfica, formación, equipo profesional y cierre con enlaces a contacto y portfolio.
+- **Continuidad:** crear `ContinuityDiptych` como componente reutilizable; permanece en estado pendiente hasta contar con dos fotografías reales de la misma persona en etapas diferentes.
+- **Recursos:** se utiliza el retrato validado de Patricia y se incorporan fotografías provisionales generadas para estudio y detrás de escena, claramente identificadas como temporales.
+- **SEO y accesibilidad:** metadata única para la ruta, encabezados semánticos, textos alternativos y respeto de `prefers-reduced-motion`.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
