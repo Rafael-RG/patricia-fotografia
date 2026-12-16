@@ -299,6 +299,14 @@
 - **Accesibilidad:** se reutiliza el sistema de revelado existente y se respeta `prefers-reduced-motion`.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Contacto con deslizamiento descendente
+
+- **Tipo:** ajuste de movimiento.
+- **Decisión:** reemplazar el revelado ascendente del bloque de contacto por una entrada descendente suave desde una posición ligeramente superior.
+- **Alcance:** el cambio se aplica únicamente al bloque de contacto del Home y del Portfolio.
+- **Accesibilidad:** se conserva la excepción para `prefers-reduced-motion`.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
