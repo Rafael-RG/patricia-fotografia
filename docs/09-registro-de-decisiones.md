@@ -370,6 +370,13 @@
 - **SEO y accesibilidad:** metadata única para la ruta, encabezados semánticos, textos alternativos y respeto de `prefers-reduced-motion`.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Ajuste de presentación y trayectoria
+
+- **Tipo:** ajuste de contenido y superficie.
+- **Decisión:** utilizar fondo blanco en la presentación personal y actualizar el título de trayectoria a “Hace más de 20 años, comencé fotografiando niños.”, manteniendo el desarrollo editorial validado.
+- **Impacto:** la apertura gana luminosidad y la trayectoria comienza con una formulación más cercana y actual.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
