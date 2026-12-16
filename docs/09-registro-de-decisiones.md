@@ -384,6 +384,13 @@
 - **Impacto:** la sección se vuelve más narrativa y evita que el año compita visualmente con la historia personal.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Ajuste de ritmo en Sobre mí
+
+- **Tipo:** corrección de maquetación responsive.
+- **Decisión:** reducir el padding vertical de la presentación personal y de la trayectoria, y ajustar levemente el ancho del retrato para evitar un vacío excesivo entre ambos bloques.
+- **Impacto:** la transición hacia “Mi trayectoria” es más continua y la relación entre texto e imagen queda más equilibrada.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
