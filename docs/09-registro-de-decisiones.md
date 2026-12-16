@@ -200,6 +200,14 @@
 - **Impacto:** la sección conserva el título y la descripción, pero ocupa menos pantalla y mejora el ritmo del recorrido.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Categorías del Portfolio en una franja
+
+- **Tipo:** ajuste de composición y navegación.
+- **Decisión:** presentar XV, Bodas y Etapas de la vida en tres bloques contiguos dentro de una misma franja en escritorio.
+- **Impacto:** la selección se percibe como un conjunto y las tres opciones quedan disponibles en una sola mirada.
+- **Responsive:** en pantallas pequeñas los bloques vuelven a apilarse verticalmente para conservar legibilidad y área táctil.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
