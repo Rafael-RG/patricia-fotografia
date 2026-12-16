@@ -248,6 +248,13 @@
 - **Responsive:** la grilla de campos pasa a una columna en pantallas pequeñas.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Orden y título de categorías
+
+- **Tipo:** ajuste de contenido y navegación.
+- **Decisión:** reemplazar el título del bloque de categorías por “Tres momentos de la vida en donde quiero acompañarte.” y ordenar las categorías como Bodas, XV y Etapas de la vida.
+- **Impacto:** el Home y el Portfolio comparten la misma secuencia editorial y diferencian mejor los momentos acompañados.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
