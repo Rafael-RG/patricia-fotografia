@@ -391,6 +391,13 @@
 - **Impacto:** la transición hacia “Mi trayectoria” es más continua y la relación entre texto e imagen queda más equilibrada.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Frase de filosofía en una línea
+
+- **Tipo:** ajuste tipográfico responsive.
+- **Decisión:** mantener “Cada celebración es única.” en una sola línea en escritorio mediante una escala más contenida y `white-space: nowrap`.
+- **Responsive:** en celular la frase vuelve a adaptarse para evitar desbordes horizontales.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
