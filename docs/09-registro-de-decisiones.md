@@ -277,6 +277,13 @@
 - **Impacto:** la sección queda más sobria y discreta, conservando los colores ya validados.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — FAQ más compacta
+
+- **Tipo:** ajuste de espaciado.
+- **Decisión:** reducir el padding vertical de cada pregunta y el espacio final de las respuestas abiertas.
+- **Impacto:** hay menos aire entre pregunta y pregunta, manteniendo la lectura y el foco visual.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
