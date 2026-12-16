@@ -22,6 +22,21 @@ export const portfolioIntro = { eyebrow: "Portfolio", title: "Fotografías para 
 
 export const portfolioProcess = { eyebrow: "Una forma de acompañar", title: "Mirar con atención lo que hace única a cada historia.", description: "Patricia trabaja con sensibilidad, cercanía y compromiso: acompaña cada etapa, observa los vínculos y busca registrar tanto los momentos importantes como aquello que sucede alrededor." };
 
+export const portfolioGallery = [
+  { src: "/photos/provisional/category-wedding-kiss.png", alt: "Pareja besándose durante una boda, imagen provisional" },
+  { src: "/photos/provisional/category-xv-dress.png", alt: "Joven con vestido de princesa, imagen provisional" },
+  { src: "/photos/provisional/category-maternity.png", alt: "Mujer embarazada en un entorno natural, imagen provisional" },
+  { src: "/photos/provisional/placeholder-wedding.jpg", alt: "Celebración de boda, imagen provisional" },
+  { src: "/photos/provisional/placeholder-couple.jpg", alt: "Pareja en un momento íntimo, imagen provisional" },
+  { src: "/photos/provisional/placeholder-portrait.jpg", alt: "Retrato editorial, imagen provisional" },
+  { src: "/photos/provisional/placeholder-details.jpg", alt: "Detalle de una celebración, imagen provisional" },
+  { src: "/photos/provisional/category-wedding-kiss.png", alt: "Abrazo de una pareja durante una boda, imagen provisional" },
+  { src: "/photos/provisional/category-xv-dress.png", alt: "Detalle de vestido de XV, imagen provisional" },
+  { src: "/photos/provisional/category-maternity.png", alt: "Retrato de embarazo, imagen provisional" },
+  { src: "/photos/provisional/placeholder-couple.jpg", alt: "Momento compartido de una pareja, imagen provisional" },
+  { src: "/photos/provisional/placeholder-details.jpg", alt: "Detalle editorial de una historia, imagen provisional" },
+] as const;
+
 export function getPortfolioCategory(slug: string) {
   return portfolioCategories.find((category) => category.slug === slug);
 }

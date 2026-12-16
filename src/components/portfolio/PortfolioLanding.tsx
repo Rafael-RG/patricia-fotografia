@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { portfolioCategories, portfolioIntro, portfolioProcess } from "@/content/portfolio";
+import { portfolioCategories, portfolioGallery, portfolioIntro, portfolioProcess } from "@/content/portfolio";
 import { ProvisionalImage } from "@/components/home/ProvisionalImage";
 import { ContactForm } from "@/components/home/ContactForm";
 
@@ -14,7 +14,7 @@ export function PortfolioLanding() {
       </Link>)}
     </section>
     <section className="portfolio-gallery section-space" aria-labelledby="portfolio-gallery-title">
-      <div className="page-container"><div className="section-heading-row"><div><p className="eyebrow">Una mirada breve</p><h2 id="portfolio-gallery-title" className="section-title">Momentos para volver a mirar.</h2></div><p className="section-aside">Una selección visual de los universos que forman parte del trabajo de Patricia.</p></div><div className="portfolio-mini-gallery">{portfolioCategories.map((category) => <figure key={`${category.slug}-gallery`}><ProvisionalImage src={category.image} alt={category.imageAlt} /><figcaption>{category.label}</figcaption></figure>)}<figure className="portfolio-mini-gallery-wide"><ProvisionalImage src={portfolioCategories[0].secondaryImage} alt={portfolioCategories[0].secondaryImageAlt} /><figcaption>Detalles que cuentan</figcaption></figure></div></div>
+      <div className="page-container"><div className="section-heading-row"><div><p className="eyebrow">Una mirada breve</p><h2 id="portfolio-gallery-title" className="section-title">Momentos para volver a mirar.</h2></div><p className="section-aside">Una selección visual de los universos que forman parte del trabajo de Patricia.</p></div><div className="portfolio-mini-gallery">{portfolioGallery.map((image, index) => <figure key={`${image.src}-${index}`} className={`portfolio-mini-gallery-item portfolio-mini-gallery-item-${index + 1}`}><ProvisionalImage src={image.src} alt={image.alt} /></figure>)}</div></div>
     </section>
     <section className="portfolio-process section-space" aria-labelledby="portfolio-process-title">
       <div className="page-container portfolio-process-inner"><p className="eyebrow">{portfolioProcess.eyebrow}</p><h2 id="portfolio-process-title" className="section-title">{portfolioProcess.title}</h2><p>{portfolioProcess.description}</p></div>

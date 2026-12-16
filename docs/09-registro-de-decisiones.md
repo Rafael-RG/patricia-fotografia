@@ -353,6 +353,14 @@
 - **Impacto:** la composición queda más limpia y concentra la atención en el título, la descripción y la imagen de cada categoría.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Galería editorial de doce imágenes
+
+- **Tipo:** avance de composición visual.
+- **Decisión:** ampliar la galería del Portfolio a doce imágenes con diferentes proporciones dentro de una retícula compacta.
+- **Composición:** separaciones uniformes de `0.35rem` en ambos ejes y un bloque cerrado mediante CSS Grid con flujo denso.
+- **Recursos:** la selección actual combina imágenes provisionales generadas y recursos locales; deberá reemplazarse por fotografías definitivas validadas.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
