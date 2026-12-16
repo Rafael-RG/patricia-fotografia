@@ -377,6 +377,13 @@
 - **Impacto:** la apertura gana luminosidad y la trayectoria comienza con una formulación más cercana y actual.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Trayectoria sin año destacado
+
+- **Tipo:** ajuste de jerarquía editorial.
+- **Decisión:** retirar el “2006” de gran escala y trasladar “Hace más de 20 años, comencé fotografiando niños…” al inicio del texto corrido de trayectoria.
+- **Impacto:** la sección se vuelve más narrativa y evita que el año compita visualmente con la historia personal.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.

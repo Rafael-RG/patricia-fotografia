@@ -6,8 +6,8 @@ export const aboutContent = {
   },
   trajectory: {
     eyebrow: "Mi trayectoria",
-    title: "Hace más de 20 años, comencé fotografiando niños.",
-    paragraphs: ["Encontraba en ellos la magia de su inocencia, su luz propia y la alegría de las familias que se reunían para celebrar la vida.", "Con el paso de los años fui adquiriendo experiencia y seguridad, abriendo camino hacia nuevas etapas de mi profesión, como las fiestas de XV años y las bodas.", "En ese recorrido conocí colegas con quienes compartí aprendizajes y experiencias que me permitieron crecer, tanto profesional como personalmente.", "Hoy, después de tantos años, sigo encontrando en cada celebración la misma emoción que me acompañó desde el comienzo."],
+    title: "Una mirada que sigue creciendo.",
+    paragraphs: ["Hace más de 20 años, comencé fotografiando niños. Encontraba en ellos la magia de su inocencia, su luz propia y la alegría de las familias que se reunían para celebrar la vida.", "Con el paso de los años fui adquiriendo experiencia y seguridad, abriendo camino hacia nuevas etapas de mi profesión, como las fiestas de XV años y las bodas.", "En ese recorrido conocí colegas con quienes compartí aprendizajes y experiencias que me permitieron crecer, tanto profesional como personalmente.", "Hoy, después de tantos años, sigo encontrando en cada celebración la misma emoción que me acompañó desde el comienzo."],
   },
   continuity: {
     eyebrow: "Historias que continúan",
