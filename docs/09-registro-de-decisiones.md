@@ -233,6 +233,13 @@
 - **Funcionalidad:** se mantiene la validación cliente/servidor y el envío preparado mediante SMTP; no se modifica la lógica de seguridad.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Separación entre categorías y servicios
+
+- **Tipo:** corrección de contenido.
+- **Decisión:** mantener como categorías del portfolio únicamente XV, Bodas y Etapas de la vida; la franja “Nuestros servicios” queda reservada para Cobertura completa, Edición y video, Entrega digital y Entrega física e impresa.
+- **Impacto:** la arquitectura de contenidos diferencia con claridad los tipos de historias fotografiadas de las prestaciones ofrecidas.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
