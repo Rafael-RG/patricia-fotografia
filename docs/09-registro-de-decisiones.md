@@ -284,6 +284,14 @@
 - **Impacto:** hay menos aire entre pregunta y pregunta, manteniendo la lectura y el foco visual.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Fotografía inmersiva fija y revelada en scroll
+
+- **Tipo:** decisión de movimiento y composición.
+- **Decisión:** utilizar la imagen de la sección inmersiva como fondo fijo en escritorio y revelar su presencia progresivamente al entrar en el viewport.
+- **Responsive:** en móvil se conserva una imagen normal dentro de la sección para priorizar rendimiento y comportamiento táctil predecible.
+- **Accesibilidad:** se respeta `prefers-reduced-motion`, mostrando la imagen sin animación para quienes lo soliciten.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.

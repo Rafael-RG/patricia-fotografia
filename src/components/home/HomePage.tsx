@@ -35,7 +35,7 @@ export function HomePage() {
 
     <section className="home-services section-space" aria-labelledby="home-services-title"><div className="page-container"><p className="eyebrow">Lo que podemos conservar</p><h2 id="home-services-title" className="section-title">Nuestros servicios</h2><div className="home-services-grid">{siteConfig.services.map((service, index) => <article key={service.label} className="home-service"><ServiceIcon index={index} /><h3>{service.label}</h3><p>{service.description}</p></article>)}</div></div></section>
 
-    <section className="immersive-scroll-section">
+    <section className="immersive-scroll-section" style={{ "--immersive-background": `url(${coupleImage})` } as CSSProperties}>
       <div className="immersive-scroll-image"><ProvisionalImage src={coupleImage} alt="Pareja en una escena íntima" /></div>
       <div className="immersive-scroll-overlay" />
       <div className="page-container immersive-scroll-content reveal-on-scroll"><p className="eyebrow">Mirar lo que permanece</p><blockquote>{home.immersiveQuote}</blockquote><span className="immersive-caption">La imagen como memoria, vínculo y presencia.</span></div>
