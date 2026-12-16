@@ -193,6 +193,13 @@
 - **Responsive:** se mantiene un margen inferior controlado en móvil para evitar que el bloque quede demasiado pegado al borde.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Introducción de Portfolio más compacta
+
+- **Tipo:** ajuste de ritmo editorial.
+- **Decisión:** reducir el espacio vertical de la introducción del Portfolio para anticipar la aparición de las categorías y sus imágenes.
+- **Impacto:** la sección conserva el título y la descripción, pero ocupa menos pantalla y mejora el ritmo del recorrido.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
