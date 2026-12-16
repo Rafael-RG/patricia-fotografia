@@ -346,6 +346,13 @@
 - **Impacto:** las tres imágenes adquieren una proporción uniforme y conservan los elementos principales al recortarse.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Simplificación de tarjetas de categorías
+
+- **Tipo:** ajuste de contenido visual.
+- **Decisión:** eliminar la fila superior con números e iconos de las tarjetas de categorías.
+- **Impacto:** la composición queda más limpia y concentra la atención en el título, la descripción y la imagen de cada categoría.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
