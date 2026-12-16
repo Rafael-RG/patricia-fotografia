@@ -240,6 +240,14 @@
 - **Impacto:** la arquitectura de contenidos diferencia con claridad los tipos de historias fotografiadas de las prestaciones ofrecidas.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Formulario más contenido
+
+- **Tipo:** ajuste visual.
+- **Decisión:** presentar el formulario sobre una tarjeta `#f2e9d8` dentro de una sección blanca, con ancho máximo reducido, campos finos y una jerarquía tipográfica más delicada.
+- **Impacto:** el contacto deja de dominar visualmente la página y conserva una presencia moderna y editorial.
+- **Responsive:** la grilla de campos pasa a una columna en pantallas pequeñas.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
