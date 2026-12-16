@@ -20,7 +20,7 @@ export function PortfolioLanding() {
       <div className="page-container portfolio-process-inner"><p className="eyebrow">{portfolioProcess.eyebrow}</p><h2 id="portfolio-process-title" className="section-title">{portfolioProcess.title}</h2><p>{portfolioProcess.description}</p></div>
     </section>
     <section className="portfolio-contact home-cta section-space" aria-labelledby="portfolio-contact-title">
-      <div className="page-container home-cta-inner"><p className="eyebrow">Me encantaría conocer tu historia</p><h2 id="portfolio-contact-title">Hablemos de ese momento tan especial.</h2><ContactForm /></div>
+      <div className="page-container home-cta-inner"><div className="home-cta-copy"><p className="eyebrow">Me encantaría conocer tu historia</p><h2 id="portfolio-contact-title">Hablemos de ese momento tan especial.</h2><p>Contame qué estás imaginando y conversemos sobre la mejor forma de conservarlo.</p></div><ContactForm /></div>
     </section>
   </main>;
 }

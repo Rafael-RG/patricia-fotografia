@@ -224,6 +224,15 @@
 - **Diseño:** título editorial centrado e iconografía lineal sobria, sin tarjetas ni sombras decorativas.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Nueva maquetación del formulario
+
+- **Tipo:** ajuste visual y de conversión.
+- **Decisión:** reorganizar el contacto en dos columnas, con mensaje editorial a la izquierda y formulario vertical a la derecha.
+- **Diseño:** fondo tinta, campos claros de bordes suaves y botón de acción en arena cálida, adaptados a la paleta existente.
+- **Responsive:** en celular las columnas se apilan y el formulario conserva campos amplios y cómodos para tocar.
+- **Funcionalidad:** se mantiene la validación cliente/servidor y el envío preparado mediante SMTP; no se modifica la lógica de seguridad.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
