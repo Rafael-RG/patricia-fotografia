@@ -1,6 +1,6 @@
 # Recursos fotográficos
 
-Las imágenes de `provisional/` son recursos editoriales temporales de Unsplash utilizados únicamente para validar composición, escala y ritmo visual. No son trabajos de Patricia y deberán reemplazarse antes de presentar el sitio como portfolio real.
+Las imágenes de `provisional/` son recursos editoriales temporales, algunos generados para validar composición, escala y ritmo visual. No son trabajos de Patricia y deberán reemplazarse antes de presentar el sitio como portfolio real.
 
 La fotografía `patricia.jpg` es un retrato real incorporado para la sección de trayectoria. Su uso y encuadre quedan sujetos a validación final.
 

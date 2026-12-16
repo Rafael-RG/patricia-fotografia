@@ -331,6 +331,14 @@
 - **Recursos:** se reutilizan fotografías locales provisionales, identificadas como tales y reemplazables por material definitivo.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Recursos específicos para cada categoría
+
+- **Tipo:** actualización de recursos visuales.
+- **Decisión:** reemplazar las imágenes genéricas de las categorías por una escena de pareja besándose para Bodas, una joven con vestido de princesa para XV y una mujer embarazada para Etapas de la vida.
+- **Origen:** recursos generados como imágenes provisionales para validar la dirección visual; no representan trabajos reales de Patricia.
+- **Pendiente:** reemplazar estos archivos por fotografías definitivas validadas antes de publicar el portfolio.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
