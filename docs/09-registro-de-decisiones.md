@@ -262,6 +262,14 @@
 - **Impacto:** la franja de servicios gana equilibrio y consistencia entre sus cuatro elementos.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Preguntas frecuentes
+
+- **Tipo:** avance de contenido y accesibilidad.
+- **Decisión:** agregar las preguntas frecuentes compartidas por Patricia al final del Home y en la página “Sobre mí”.
+- **Diseño:** acordeón nativo con `details/summary`, para mantener la sección compacta y permitir navegar las respuestas sin sobrecargar la página.
+- **Contenido:** las preguntas y respuestas quedan centralizadas en `src/content/faq.ts` para facilitar su revisión y actualización.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
