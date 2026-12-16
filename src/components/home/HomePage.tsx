@@ -54,7 +54,7 @@ export function HomePage() {
 
     <section className="testimonials-section section-space"><div className="page-container testimonials-inner"><p className="eyebrow">Palabras de quienes confiaron</p><div className="testimonial-placeholder"><span>Los testimonios reales se incorporarán cuando estén disponibles.</span></div></div></section>
 
-    <section className="home-cta section-space"><div className="page-container home-cta-inner"><div className="home-cta-copy"><p className="eyebrow">Me encantaría conocer tu historia</p><h2 className="section-title">Hablemos de ese momento tan especial.</h2><p>Contame qué estás imaginando y conversemos sobre la mejor forma de conservarlo.</p></div><ContactForm /></div></section>
+    <section className="home-cta section-space"><div className="page-container home-cta-inner reveal-on-scroll"><div className="home-cta-copy"><p className="eyebrow">Me encantaría conocer tu historia</p><h2 className="section-title">Hablemos de ese momento tan especial.</h2><p>Contame qué estás imaginando y conversemos sobre la mejor forma de conservarlo.</p></div><ContactForm /></div></section>
     <FaqSection />
   </>;
 }

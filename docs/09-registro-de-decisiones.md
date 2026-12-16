@@ -292,6 +292,13 @@
 - **Accesibilidad:** se respeta `prefers-reduced-motion`, mostrando la imagen sin animación para quienes lo soliciten.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Revelado del bloque de contacto
+
+- **Tipo:** decisión de movimiento.
+- **Decisión:** animar el bloque completo de contacto al entrar en el viewport: encabezado, texto y tarjeta del formulario se despliegan como una unidad.
+- **Accesibilidad:** se reutiliza el sistema de revelado existente y se respeta `prefers-reduced-motion`.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
