@@ -7,6 +7,7 @@ export const siteConfig = {
   contact: { phone: "+598 94522559", phoneHref: "tel:+59894522559", email: "fotografiaidiartegaray@gmail.com", instagram: "https://www.instagram.com/fotografia.idiartegaray/" },
   navigation: [{ label: "Inicio", href: "/" }, { label: "Sobre mí", href: "/sobre-mi" }, { label: "Portfolio", href: "/portfolio" }, { label: "Servicios", href: "/servicios" }, { label: "Contacto", href: "/contacto" }],
   portfolioCategories: [{ slug: "xv", label: "XV", description: "Retratos, preparativos, celebración y emoción." }, { slug: "bodas", label: "Bodas", description: "Parejas, ceremonia, vínculos y momentos espontáneos." }, { slug: "etapas-de-la-vida", label: "Etapas de la vida", description: "Bebés, primer añito, bautismos y embarazo." }],
+  services: [{ label: "Fotografía de XV años", description: "Retratos, preparativos y celebración con una mirada sensible." }, { label: "Fotografía de bodas", description: "La ceremonia, los vínculos y todo lo que sucede alrededor." }, { label: "Etapas de la vida", description: "Bebés, primer añito, bautismos y embarazo." }, { label: "Segundo fotógrafo", description: "Una mirada complementaria cuando el evento lo requiere." }],
   home: {
     heroTitle: "Los momentos que atesoramos, para conservarlos en el tiempo.",
     heroDescription: "XV años, bodas y etapas de la vida fotografiadas con sensibilidad, cercanía y compromiso.",

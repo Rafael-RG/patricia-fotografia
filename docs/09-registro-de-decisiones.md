@@ -216,6 +216,14 @@
 - **Recursos:** la mini galería reutiliza imágenes provisionales locales, identificadas como tales y reemplazables por fotografías definitivas.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Servicios destacados en el Home
+
+- **Tipo:** avance de contenido y navegación.
+- **Decisión:** incorporar una franja de servicios en el Home con cuatro prestaciones basadas en la documentación: XV años, bodas, etapas de la vida y segundo fotógrafo cuando el evento lo requiere.
+- **Impacto:** la propuesta de trabajo queda visible antes del recorrido inmersivo y se evita presentar como confirmados servicios no documentados.
+- **Diseño:** título editorial centrado e iconografía lineal sobria, sin tarjetas ni sombras decorativas.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.

@@ -4,6 +4,7 @@ import { siteConfig } from "@/content/site";
 import { PortfolioLinks } from "@/components/pages/PortfolioLinks";
 import { ProvisionalImage } from "@/components/home/ProvisionalImage";
 import { ContactForm } from "@/components/home/ContactForm";
+import { ServiceIcon } from "@/components/pages/ServiceIcon";
 
 const weddingImage = "/photos/provisional/placeholder-wedding.jpg";
 const coupleImage = "/photos/provisional/placeholder-couple.jpg";
@@ -30,6 +31,8 @@ export function HomePage() {
         <div className="mt-16"><PortfolioLinks /></div>
       </div>
     </section>
+
+    <section className="home-services section-space" aria-labelledby="home-services-title"><div className="page-container"><p className="eyebrow">Lo que podemos conservar</p><h2 id="home-services-title" className="section-title">Nuestros servicios</h2><div className="home-services-grid">{siteConfig.services.map((service, index) => <article key={service.label} className="home-service"><ServiceIcon index={index} /><h3>{service.label}</h3><p>{service.description}</p></article>)}</div></div></section>
 
     <section className="immersive-scroll-section">
       <div className="immersive-scroll-image"><ProvisionalImage src={coupleImage} alt="Pareja en una escena íntima" /></div>
