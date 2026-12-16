@@ -255,6 +255,13 @@
 - **Impacto:** el Home y el Portfolio comparten la misma secuencia editorial y diferencian mejor los momentos acompañados.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Alineación de iconografía de servicios
+
+- **Tipo:** ajuste visual.
+- **Decisión:** centrar cada icono respecto del título y la descripción de su servicio, con una columna flex de alineación uniforme.
+- **Impacto:** la franja de servicios gana equilibrio y consistencia entre sus cuatro elementos.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.

@@ -50,8 +50,8 @@ p { margin: 0; }
 .home-services > .page-container > h2 { margin-top: 1rem; color: var(--color-toasted-brown); text-align: center; }
 .home-services > .page-container > .eyebrow { text-align: center; }
 .home-services-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; margin-top: 4rem; }
-.home-service { text-align: center; }
-.service-icon { width: 4.5rem; height: 3.5rem; fill: none; stroke: var(--color-toasted-brown); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.3; }
+.home-service { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.service-icon { display: block; width: 4.5rem; height: 3.5rem; margin-inline: auto; fill: none; stroke: var(--color-toasted-brown); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.3; }
 .home-service h3 { margin-top: 1.5rem; color: var(--color-ink); font-family: var(--font-manrope), sans-serif; font-size: .95rem; font-weight: 600; line-height: 1.3; }
 .home-service p { max-width: 15rem; margin: .75rem auto 0; color: color-mix(in srgb, var(--color-toasted-brown) 72%, transparent); font-size: .85rem; line-height: 1.5; }
 .portfolio-category-links { display: grid; gap: 1rem; }
