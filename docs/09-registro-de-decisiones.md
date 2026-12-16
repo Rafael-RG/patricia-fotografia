@@ -315,6 +315,14 @@
 - **Responsive:** en móvil se mantiene la imagen dentro del flujo normal.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Scroll reveal para el formulario
+
+- **Tipo:** ajuste de movimiento.
+- **Decisión:** aplicar el efecto `Scroll reveal` directamente a la tarjeta del formulario, manteniendo estáticos el título y el texto introductorio.
+- **Impacto:** la tarjeta aparece progresivamente al entrar en el viewport, con una entrada editorial sutil y coherente con el resto del sitio.
+- **Accesibilidad:** se conserva la desactivación de animaciones para `prefers-reduced-motion`.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
