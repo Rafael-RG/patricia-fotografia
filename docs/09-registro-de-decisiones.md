@@ -185,6 +185,14 @@
 - **Comprobaciones:** lint, TypeScript y build de producción con Webpack correctos. El build Turbopack del entorno falló por una restricción de procesos/puertos al procesar CSS.
 - **Pendientes:** validar composición en desktop/tablet/celular, incorporar selección real, revisar textos SEO específicos y completar el formulario de contacto.
 
+## 2026-12-15 — Más aire bajo el hero
+
+- **Tipo:** ajuste de composición responsive.
+- **Decisión:** elevar visualmente el bloque de título, descripción y enlace del hero mediante un mayor espacio inferior.
+- **Impacto:** el mensaje principal queda más arriba y la imagen conserva mayor presencia antes de la siguiente sección, sin modificar el contenido.
+- **Responsive:** se mantiene un margen inferior controlado en móvil para evitar que el bloque quede demasiado pegado al borde.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
