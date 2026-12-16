@@ -18,7 +18,7 @@ Obtener selección fotográfica, retrato, logotipo o confirmación de solución 
 
 ## Etapa 4 — Implementación incremental
 
-**Estado: Portfolio implementado en primera versión visual.** Se construyeron `/portfolio` y las páginas `/portfolio/xv`, `/portfolio/bodas` y `/portfolio/etapas-de-la-vida` con datos centralizados, layouts editoriales reutilizables, composiciones asimétricas, bloques inmersivos, navegación entre categorías y recursos provisionales identificados. Pendiente de validar dirección visual e incorporar la selección fotográfica definitiva.
+**Estado: Portfolio, Servicios y Contacto implementados en primera versión visual.** Se construyeron `/portfolio`, `/servicios` y las páginas `/portfolio/xv`, `/portfolio/bodas` y `/portfolio/etapas-de-la-vida` con datos centralizados, layouts editoriales reutilizables, composiciones asimétricas, bloques inmersivos, navegación entre categorías y recursos provisionales identificados. `/servicios` comunica la experiencia de contratación, proceso, servicios asociados y FAQ por temática. `/contacto` cuenta con formulario adaptativo conectado a la API SMTP existente, canales directos y FAQ específica. Pendiente de validar dirección visual, contenidos comerciales, credenciales SMTP e incorporar la selección fotográfica definitiva.
 
 ## Etapa 5 — Revisión y preparación de publicación
 

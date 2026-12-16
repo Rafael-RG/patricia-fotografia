@@ -398,6 +398,301 @@
 - **Responsive:** en celular la frase vuelve a adaptarse para evitar desbordes horizontales.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Página de contacto editorial y formulario adaptativo
+
+- **Tipo:** avance funcional y visual.
+- **Decisión:** reemplazar el placeholder de `/contacto` por una página editorial con bienvenida, formulario detallado, canales directos, preguntas frecuentes específicas y cierre fotográfico.
+- **Formulario:** reutiliza la lógica SMTP existente, agrega campos condicionales según el servicio, preselección mediante `?servicio=xv`, `?servicio=bodas` o `?servicio=book-embarazo`, validación cliente/servidor, honeypot, rate limit, estados de carga y aviso de privacidad.
+- **Dirección de arte:** el formulario detallado se integra en una composición abierta de dos columnas y no se replica la tarjeta compacta del Home.
+- **Contenido:** las preguntas de contacto quedan centralizadas en `src/content/contact.ts`; los datos de WhatsApp, correo e Instagram permanecen centralizados en `src/content/site.ts`.
+- **SEO y accesibilidad:** metadata específica para la ruta, encabezados semánticos, enlaces directos, labels asociados visualmente, mensajes `aria-live`, acordeones nativos y respeto de movimiento reducido.
+- **Pendientes:** configurar credenciales SMTP en Hostinger, confirmar textos comerciales, revisar respuestas FAQ con Patricia y reemplazar la fotografía provisional del cierre.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Actualización del texto de presentación en Sobre mí
+
+- **Tipo:** ajuste de contenido editorial.
+- **Decisión:** reemplazar la presentación personal de `/sobre-mi` por el texto proporcionado por Patricia, con su recorrido desde 2006, la ampliación hacia XV y bodas, el trabajo con colegas y el compromiso actual del equipo.
+- **Impacto:** la apertura comunica una voz más personal y completa sin modificar la estructura, la fotografía ni la dirección visual de la página.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Primera versión de Servicios
+
+- **Tipo:** avance de página editorial.
+- **Decisión:** reemplazar el placeholder de `/servicios` por una experiencia que comunica la forma de contratar a Patricia, separando las categorías fotográficas de los servicios asociados.
+- **Contenido:** se incorporaron bloques para XV, Bodas, Etapas de la vida, dos fotógrafos cuando corresponde, filmación, productos fotográficos, proceso de trabajo, preguntas frecuentes por temática y cierre hacia Contacto.
+- **Arquitectura:** el contenido queda centralizado en `src/content/services.ts`; se reutilizan `ProvisionalImage`, el sistema de enlaces y el acordeón accesible basado en `details`/`summary`.
+- **Recursos:** se reutilizan fotografías provisionales locales, siempre identificadas como tales. El bloque de dos miradas incluye una aclaración explícita para no presentar dos eventos distintos como un mismo instante.
+- **SEO y accesibilidad:** metadata específica, jerarquía de encabezados, enlaces internos hacia Portfolio y Contacto, textos alternativos, acordeones navegables por teclado y respeto de movimiento reducido.
+- **Pendientes:** validar textos con Patricia, reemplazar imágenes provisionales, incorporar material real para filmación/productos y revisar los datos comerciales antes de publicar.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Imágenes provisionales específicas para servicios de etapas de la vida
+
+- **Tipo:** actualización de recursos visuales.
+- **Decisión:** reemplazar las imágenes genéricas de Books de bebés, Primer añito y Bautismos por tres fotografías conceptuales generadas específicamente para esos servicios.
+- **Archivos:** `public/photos/provisional/service-baby-book-v2.png`, `service-first-birthday-v2.png` y `service-baptism-v2.png`.
+- **Dirección visual:** mantener una fotografía cálida, natural y editorial, con encuadre vertical compatible con la composición actual.
+- **Advertencia:** son recursos generados y provisionales; no representan trabajos reales de Patricia y deberán reemplazarse por fotografías auténticas antes de publicar el portfolio definitivo.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Dos miradas horizontales para XV
+
+- **Tipo:** actualización de recursos visuales y composición.
+- **Decisión:** reemplazar las imágenes de la sección “Un mismo instante, dos miradas” por dos escenas horizontales conceptualmente relacionadas: una quinceañera entrando a su fiesta y su familia reaccionando con emoción.
+- **Archivos:** `public/photos/provisional/service-xv-entrance-v2.png` y `service-xv-family-reaction-v2.png`.
+- **Composición:** ajustar ambos contenedores a una relación horizontal `16 / 9` para reforzar la lectura simultánea de las dos perspectivas.
+- **Advertencia:** las imágenes son generadas y provisionales; se aclara en la interfaz que no constituyen un registro real de Patricia.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Álbum premium como recurso visual de productos
+
+- **Tipo:** actualización de recurso visual.
+- **Decisión:** reemplazar la imagen floral del bloque de productos fotográficos en `/servicios` por una fotografía conceptual de un álbum premium de tapa textil y páginas abiertas.
+- **Archivo:** `public/photos/provisional/service-premium-album-v2.png`.
+- **Advertencia:** la imagen es generada y provisional; no representa un álbum real entregado por Patricia ni implica dimensiones, materiales o terminaciones comerciales confirmadas.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Ajuste de nomenclatura en Etapas de la vida
+
+- **Tipo:** ajuste de contenido.
+- **Decisión:** reemplazar el rótulo “Bautismos” por “Celebraciones” en el bloque de servicios de Etapas de la vida y retirar la referencia específica del texto alternativo.
+- **Impacto:** el bloque queda más amplio y flexible sin modificar su composición ni su enlace de consulta.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Ajuste del título de FAQ en Servicios
+
+- **Tipo:** ajuste de contenido.
+- **Decisión:** reemplazar “Antes de elegir cómo conservarlo.” por “¿Todavía tenés dudas?” en la sección de preguntas frecuentes de `/servicios`.
+- **Impacto:** se alinea la formulación con el tono conversacional ya utilizado en el Home y Sobre mí.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Simplificación de FAQ de Servicios
+
+- **Tipo:** ajuste de contenido.
+- **Decisión:** eliminar la pregunta “¿Cómo se prepara un presupuesto?” de las preguntas frecuentes de `/servicios`.
+- **Impacto:** la sección queda más breve y evita repetir información ya presente en el formulario de contacto.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Revelado individual del proceso de trabajo
+
+- **Tipo:** interacción y movimiento.
+- **Decisión:** aplicar `Scroll reveal` a cada uno de los seis pasos del proceso de trabajo en `/servicios`, para que aparezcan individualmente desde abajo a medida que entran en el viewport.
+- **Accesibilidad:** se reutiliza el sistema existente y se conserva la desactivación del movimiento para `prefers-reduced-motion`.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Apertura de Servicios alineada al Home
+
+- **Tipo:** ajuste de composición visual.
+- **Decisión:** reemplazar la introducción editorial en dos columnas de `/servicios` por una apertura fotográfica de fondo, con capa de contraste y texto superpuesto, siguiendo el lenguaje visual del Home.
+- **Responsive:** en escritorio la imagen se mantiene como fondo fijo; en pantallas pequeñas se conserva como imagen visible dentro del hero.
+- **Pendiente:** reemplazar la fotografía provisional por material validado antes de publicar.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Título del proceso en una línea
+
+- **Tipo:** ajuste tipográfico responsive.
+- **Decisión:** mantener “Mucho más que el día de la fiesta.” en una única línea en escritorio.
+- **Responsive:** permitir el salto natural en pantallas pequeñas para conservar la legibilidad.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Nueva imagen de hero para Servicios
+
+- **Tipo:** actualización de recurso visual.
+- **Decisión:** reemplazar la imagen anterior del hero de `/servicios` por una escena horizontal de una celebración en un salón moderno, con invitados disfrutando y espacio visual para el texto superpuesto.
+- **Archivo:** `public/photos/provisional/service-hero-celebration-v2.png`.
+- **Advertencia:** es una imagen generada y provisional; no representa un evento real fotografiado por Patricia.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Ancho de lectura en bloque de dos miradas
+
+- **Tipo:** ajuste de legibilidad y composición.
+- **Decisión:** limitar explícitamente el ancho del título y los dos párrafos de “Un mismo instante, dos miradas.” para mantenerlos dentro del espacio editorial delimitado.
+- **Impacto:** se evitan líneas excesivamente largas y se mejora la comprensión del bloque antes de las imágenes.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Retiro de etiquetas visuales de imágenes provisionales
+
+- **Tipo:** ajuste de presentación.
+- **Decisión:** eliminar la etiqueta visual “Imagen provisional” de todas las imágenes del sitio para limpiar la composición.
+- **Accesibilidad y control interno:** se conserva la identificación en los textos alternativos y en la documentación, sin presentar los recursos como trabajos definitivos.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Eliminación de la sección Mi trayectoria
+
+- **Tipo:** ajuste de contenido y estructura.
+- **Decisión:** retirar de `/sobre-mi` la sección “Mi trayectoria”, incluyendo el título “Una mirada que sigue creciendo.” y su desarrollo narrativo.
+- **Impacto:** la página pasa directamente de la presentación personal a la sección de continuidad, conservando las demás partes sin cambios.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Título de continuidad en una línea
+
+- **Tipo:** ajuste tipográfico responsive.
+- **Decisión:** mantener “El privilegio de verlos crecer.” en una única línea en escritorio.
+- **Responsive:** permitir el salto natural en pantallas pequeñas para conservar la legibilidad.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Eliminación del bloque Primer añito
+
+- **Tipo:** ajuste de contenido.
+- **Decisión:** retirar el bloque “Primer añito” de la sección “Etapas de la vida” en `/servicios`.
+- **Impacto:** la sección conserva únicamente los servicios actualmente priorizados: Book de embarazo, Books de bebés y Celebraciones.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Grilla de tres bloques a ancho completo
+
+- **Tipo:** ajuste de maquetación responsive.
+- **Decisión:** reestructurar la grilla de “Etapas de la vida” en tres columnas iguales para que los bloques ocupen todo el ancho del contenedor, en continuidad con las secciones superiores.
+- **Responsive:** se conservan las adaptaciones existentes para tablet y celular.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Retiro de FAQ en Sobre mí
+
+- **Tipo:** ajuste de estructura.
+- **Decisión:** quitar la sección de preguntas frecuentes de `/sobre-mi`.
+- **Impacto:** las FAQ permanecen disponibles en Home, Servicios y Contacto, donde resultan más relevantes para la consulta.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Simplificación del encabezado de Servicios en Home
+
+- **Tipo:** ajuste de contenido.
+- **Decisión:** eliminar el antetítulo “Lo que podemos conservar” del bloque de servicios del Home.
+- **Impacto:** se conserva el título principal “Nuestros servicios” y la presentación de los cuatro servicios.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Retiro de FAQ en Contacto
+
+- **Tipo:** ajuste de estructura y contenido.
+- **Decisión:** eliminar de `/contacto` el bloque “Antes de conocernos”, el título “Algunas respuestas para empezar.” y sus cinco preguntas.
+- **Impacto:** la página concentra la atención en el formulario, los canales directos y el cierre fotográfico.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Retiro de apertura editorial en Contacto
+
+- **Tipo:** ajuste de estructura y contenido.
+- **Decisión:** eliminar de `/contacto` la apertura “Hablemos”, el título “Me encantará conocer tu historia.” y su texto introductorio.
+- **Impacto:** la página comienza directamente con la conversación/formulario y los canales directos, reduciendo el recorrido hasta la consulta.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Preguntas frecuentes en Contacto
+
+- **Tipo:** reutilización de contenido y estructura.
+- **Decisión:** agregar en `/contacto` el mismo bloque de preguntas frecuentes que aparece en el Home, inmediatamente después de la imagen de cierre y la frase “El tiempo pasa. Lo que sentimos merece permanecer.”.
+- **Impacto:** las consultas frecuentes quedan disponibles al final del recorrido de contacto, sin duplicar preguntas ni respuestas en el contenido.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Aire debajo del cabezal en Contacto
+
+- **Tipo:** ajuste de espaciado.
+- **Decisión:** agregar un margen superior moderado al bloque principal de `/contacto` para separar el formulario y el contacto directo del cabezal.
+- **Impacto:** mejora la lectura inicial sin modificar la estructura ni aumentar el tamaño de los elementos.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Fondo beige para la tarjeta del formulario de Contacto
+
+- **Tipo:** ajuste visual.
+- **Decisión:** mantener blanca el área general de `/contacto` y aplicar el fondo beige de la identidad visual únicamente a la tarjeta que contiene el formulario y su encabezado.
+- **Impacto:** el formulario queda visualmente delimitado sin extender el beige al contacto directo.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Mayor altura en la galería del Portfolio
+
+- **Tipo:** ajuste de maquetación visual.
+- **Decisión:** aumentar la altura base de los contenedores de la galería mosaico del Portfolio, manteniendo la grilla y los márgenes finos existentes.
+- **Impacto:** las fotografías apaisadas disponen de un encuadre más amplio y se leen mejor dentro de la composición.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Imagen adicional en la galería del Portfolio
+
+- **Tipo:** ajuste de contenido visual.
+- **Decisión:** agregar una decimotercera imagen, correspondiente a un álbum fotográfico premium, para completar el espacio disponible del mosaico.
+- **Impacto:** la galería presenta una imagen adicional sin modificar sus márgenes ni la estructura de la grilla.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Retiro del encabezado de la galería del Portfolio
+
+- **Tipo:** ajuste de contenido.
+- **Decisión:** eliminar de la sección de galería del Portfolio el título “Momentos para volver a mirar.” y la descripción introductoria.
+- **Impacto:** la galería comienza directamente con las imágenes y conserva su composición visual.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Fondo blanco en la primera sección del Portfolio
+
+- **Tipo:** ajuste visual.
+- **Decisión:** aplicar fondo blanco a la primera sección introductoria del Portfolio, manteniendo el contenido alineado dentro del contenedor habitual.
+- **Impacto:** la apertura queda visualmente diferenciada del resto de la página.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Revelado progresivo de la galería del Portfolio
+
+- **Tipo:** interacción y movimiento.
+- **Decisión:** aplicar a cada imagen de la galería el efecto de aparición desde abajo al hacer scroll, con un pequeño desfase entre imágenes.
+- **Impacto:** las fotografías se revelan progresivamente, una a una, manteniendo la composición del mosaico.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Reemplazo de imágenes en Dos miradas sobre un instante
+
+- **Tipo:** actualización de contenido visual.
+- **Decisión:** reemplazar las imágenes provisionales de la sección de doble perspectiva en Servicios por las dos imágenes adjuntadas: entrada de la quinceañera y reacción de su familia.
+- **Impacto:** la sección muestra la situación narrativa solicitada con imágenes finales aportadas por la usuaria.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Retiro del efecto de scroll en la galería del Portfolio
+
+- **Tipo:** ajuste de interacción.
+- **Decisión:** quitar el revelado progresivo de la galería visual del Portfolio.
+- **Impacto:** las imágenes quedan visibles desde el inicio; se conservan los efectos de scroll de las demás secciones.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Zoom al pasar el cursor en la galería del Portfolio
+
+- **Tipo:** interacción visual.
+- **Decisión:** agregar un zoom suave individual al pasar el cursor sobre cada fotografía de la galería.
+- **Impacto:** cada imagen gana una interacción sutil sin salir de los límites de su contenedor.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Imágenes de XV en Dos miradas del Home
+
+- **Tipo:** actualización de contenido visual.
+- **Decisión:** usar en la sección “Dos miradas sobre un instante” del Home las imágenes de la quinceañera entrando a su fiesta y la reacción de su familia.
+- **Impacto:** la sección comunica la secuencia narrativa solicitada sin modificar las imágenes del hero ni del bloque inmersivo.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Retiro del texto lateral de Dos miradas
+
+- **Tipo:** ajuste de contenido.
+- **Decisión:** eliminar de la sección “Dos miradas sobre un instante” del Home el texto lateral sobre el segundo fotógrafo.
+- **Impacto:** el bloque queda más limpio y concentra la atención en el título, las imágenes y el texto breve inferior.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Título de Dos miradas en dos líneas
+
+- **Tipo:** ajuste de tipografía y composición.
+- **Decisión:** forzar el título “Cuando el momento sucede, también importa lo que queda alrededor.” en dos líneas.
+- **Impacto:** mejora la lectura y conserva la jerarquía visual del bloque.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Compatibilidad con atributo de extensión en la hidratación
+
+- **Tipo:** corrección técnica.
+- **Decisión:** agregar `suppressHydrationWarning` al `<body>` del layout raíz para tolerar el atributo `cz-shortcut-listen` inyectado por una extensión del navegador.
+- **Impacto:** se evita el aviso de hidratación provocado por código externo sin modificar el HTML funcional de la aplicación.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Ajuste de composición en Dos miradas
+
+- **Tipo:** ajuste de maquetación.
+- **Decisión:** reducir levemente la imagen vertical principal y mover el texto breve hacia el lado derecho indicado en la referencia.
+- **Responsive:** en pantallas pequeñas el texto vuelve a ubicarse debajo de las imágenes para preservar la legibilidad.
+- **Validación requerida:** sí.
+
+## 2026-12-16 — Unificación de escala tipográfica
+
+- **Tipo:** sistema visual y tipografía.
+- **Decisión:** establecer variables compartidas para cuerpo de texto, etiquetas y subtítulos, y unificar la escala de los títulos editoriales y de sección.
+- **Impacto:** los textos que conviven dentro de una misma composición mantienen tamaños coherentes, tomando como referencia la diagramación del formulario de Contacto.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.

@@ -9,6 +9,8 @@ import { FaqSection } from "@/components/pages/FaqSection";
 
 const weddingImage = "/photos/provisional/placeholder-wedding.jpg";
 const coupleImage = "/photos/provisional/placeholder-couple.jpg";
+const perspectiveMainImage = "/photos/provisional/service-xv-entrance-client.webp";
+const perspectiveDetailImage = "/photos/provisional/service-xv-family-reaction-client.webp";
 const patriciaImage = "/photos/patricia.jpg";
 
 export function HomePage() {
@@ -33,7 +35,7 @@ export function HomePage() {
       </div>
     </section>
 
-    <section className="home-services section-space" aria-labelledby="home-services-title"><div className="page-container"><p className="eyebrow">Lo que podemos conservar</p><h2 id="home-services-title" className="section-title">Nuestros servicios</h2><div className="home-services-grid">{siteConfig.services.map((service, index) => <article key={service.label} className="home-service"><ServiceIcon index={index} /><h3>{service.label}</h3><p>{service.description}</p></article>)}</div></div></section>
+    <section className="home-services section-space" aria-labelledby="home-services-title"><div className="page-container"><h2 id="home-services-title" className="section-title">Nuestros servicios</h2><div className="home-services-grid">{siteConfig.services.map((service, index) => <article key={service.label} className="home-service"><ServiceIcon index={index} /><h3>{service.label}</h3><p>{service.description}</p></article>)}</div></div></section>
 
     <section className="immersive-scroll-section" style={{ "--immersive-background": `url(${coupleImage})` } as CSSProperties}>
       <div className="immersive-scroll-image"><ProvisionalImage src={coupleImage} alt="Pareja en una escena íntima" /></div>
@@ -49,7 +51,7 @@ export function HomePage() {
     </section>
 
     <section className="perspectives-section section-space">
-      <div className="page-container"><div className="section-heading-row"><div><p className="eyebrow">Dos miradas sobre un instante</p><h2 className="section-title">Cuando el momento sucede, también importa lo que queda alrededor.</h2></div><p className="section-aside">En los eventos que lo requieren, Patricia trabaja con un segundo fotógrafo para registrar distintas perspectivas de una misma emoción.</p></div><div className="perspectives-grid"><div className="perspective-image perspective-image-main"><ProvisionalImage src={weddingImage} alt="Escena de celebración provisional" /></div><div className="perspective-image perspective-image-detail"><ProvisionalImage src={coupleImage} alt="Reacción de una pareja provisional" /></div><p className="perspective-caption">Una mirada para el instante. Otra para quienes lo están viviendo.</p></div></div>
+      <div className="page-container"><div className="section-heading-row"><div><p className="eyebrow">Dos miradas sobre un instante</p><h2 className="section-title"><span className="perspectives-title-line">Cuando el momento sucede, también</span><span className="perspectives-title-line">importa lo que queda alrededor.</span></h2></div></div><div className="perspectives-grid"><div className="perspective-image perspective-image-main"><ProvisionalImage src={perspectiveMainImage} alt="Quinceañera entrando a su fiesta" provisional={false} /></div><div className="perspective-image perspective-image-detail"><ProvisionalImage src={perspectiveDetailImage} alt="Familia emocionada al ver entrar a la quinceañera" provisional={false} /></div><p className="perspective-caption"><span className="perspective-caption-line">Una mirada para el instante.</span><span className="perspective-caption-line">Otra para quienes lo están viviendo.</span></p></div></div>
     </section>
 
     <section className="testimonials-section section-space"><div className="page-container testimonials-inner"><p className="eyebrow">Palabras de quienes confiaron</p><div className="testimonial-placeholder"><span>Los testimonios reales se incorporarán cuando estén disponibles.</span></div></div></section>

@@ -19,5 +19,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="es-UY" className={`${manrope.variable} ${zillaSlab.variable}`}><body><a className="skip-link" href="#main-content">Saltar al contenido</a><Header /><main id="main-content">{children}</main><Footer /></body></html>;
+  return <html lang="es-UY" className={`${manrope.variable} ${zillaSlab.variable}`}><body suppressHydrationWarning><a className="skip-link" href="#main-content">Saltar al contenido</a><Header /><main id="main-content">{children}</main><Footer /></body></html>;
 }

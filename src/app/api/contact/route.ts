@@ -46,9 +46,9 @@ export async function POST(request: Request) {
 
   try {
     const transporter = nodemailer.createTransport({ host, port, secure, auth: { user, pass: password }, connectionTimeout: 10000, greetingTimeout: 10000, socketTimeout: 15000 });
-    await transporter.sendMail({ from, to, replyTo: validation.values.email, subject: `Nueva consulta · ${validation.values.eventType}`, text: [`Nombre: ${validation.values.name}`, `Email: ${validation.values.email}`, `Teléfono: ${validation.values.phone || "No informado"}`, `Tipo de evento: ${validation.values.eventType}`, `Fecha: ${validation.values.eventDate || "No informada"}`, `Lugar: ${validation.values.location || "No informado"}`, "", validation.values.message].join("\n") });
-    return Response.json({ ok: true, message: "Gracias. Recibimos tu consulta y te responderemos a la brevedad." });
+    await transporter.sendMail({ from, to, replyTo: validation.values.email, subject: `Nueva consulta · ${validation.values.eventType}`, text: [`Nombre: ${validation.values.name}`, `Email: ${validation.values.email}`, `Teléfono: ${validation.values.phone}`, `Tipo de evento: ${validation.values.eventType}`, `Fecha: ${validation.values.eventDate || "No informada"}`, `Lugar: ${validation.values.location || "No informado"}`, `Invitados: ${validation.values.guestCount || "No informado"}`, `Duración: ${validation.values.duration || "No informada"}`, `Empresa: ${validation.values.company || "No corresponde"}`, `Origen: ${validation.values.source || "No informado"}`, `Modalidad: ${validation.values.sessionType || "No corresponde"}`, "", validation.values.message].join("\n") });
+    return Response.json({ ok: true, message: "¡Gracias por escribirme! Me encantará conocer más sobre lo que estás planificando. Pronto me pondré en contacto contigo." });
   } catch {
-    return Response.json({ ok: false, message: "No pudimos enviar la consulta. Probá nuevamente o escribí directamente al correo de contacto." }, { status: 502 });
+    return Response.json({ ok: false, message: "No pudimos enviar tu consulta. Volvé a intentarlo o escribime directamente por WhatsApp." }, { status: 502 });
   }
 }

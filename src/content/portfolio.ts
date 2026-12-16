@@ -35,6 +35,7 @@ export const portfolioGallery = [
   { src: "/photos/provisional/category-maternity.png", alt: "Retrato de embarazo, imagen provisional" },
   { src: "/photos/provisional/placeholder-couple.jpg", alt: "Momento compartido de una pareja, imagen provisional" },
   { src: "/photos/provisional/placeholder-details.jpg", alt: "Detalle editorial de una historia, imagen provisional" },
+  { src: "/photos/provisional/service-premium-album-v2.png", alt: "Álbum fotográfico premium, imagen provisional" },
 ] as const;
 
 export function getPortfolioCategory(slug: string) {

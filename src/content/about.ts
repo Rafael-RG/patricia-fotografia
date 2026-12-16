@@ -2,12 +2,7 @@ export const aboutContent = {
   personal: {
     eyebrow: "Detrás de cada fotografía",
     title: "Hola, soy Patricia.",
-    paragraphs: ["Soy fotógrafa y, desde 2006, tengo el privilegio de acompañar a personas y familias en algunos de los momentos más importantes de sus vidas.", "Encuentro en la fotografía una manera de conservar aquello que el tiempo transforma, pero que queremos recordar siempre: las emociones, los encuentros y los vínculos que forman parte de nuestra historia."],
-  },
-  trajectory: {
-    eyebrow: "Mi trayectoria",
-    title: "Una mirada que sigue creciendo.",
-    paragraphs: ["Hace más de 20 años, comencé fotografiando niños. Encontraba en ellos la magia de su inocencia, su luz propia y la alegría de las familias que se reunían para celebrar la vida.", "Con el paso de los años fui adquiriendo experiencia y seguridad, abriendo camino hacia nuevas etapas de mi profesión, como las fiestas de XV años y las bodas.", "En ese recorrido conocí colegas con quienes compartí aprendizajes y experiencias que me permitieron crecer, tanto profesional como personalmente.", "Hoy, después de tantos años, sigo encontrando en cada celebración la misma emoción que me acompañó desde el comienzo."],
+    paragraphs: ["Mi camino en la fotografía comenzó en 2006, fotografiando niños. Encontraba en ellos la magia de su inocencia, su luz propia y la alegría de las familias que se reunían para celebrar la vida.", "Con el paso de los años fui adquiriendo experiencia y seguridad, ampliando mi mirada hacia las fiestas de XV años y las bodas. En este recorrido conocí colegas con quienes sigo compartiendo aprendizajes y creciendo profesionalmente.", "Hoy cuento con un equipo de profesionales que me acompaña y comparte mi manera de entender la fotografía: conservar en el tiempo las emociones, los momentos y los vínculos que forman parte de nuestra historia.", "Seguimos asumiendo cada celebración con el mismo compromiso y responsabilidad del primer día, poniendo el corazón en cada click."],
   },
   continuity: {
     eyebrow: "Historias que continúan",
