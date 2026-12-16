@@ -20,6 +20,8 @@ export const portfolioCategories: PortfolioCategory[] = [
 
 export const portfolioIntro = { eyebrow: "Portfolio", title: "Fotografías para volver a sentir.", description: "Tres universos para conservar los momentos que atesoramos y los vínculos humanos que les dan significado." };
 
+export const portfolioProcess = { eyebrow: "Una forma de acompañar", title: "Mirar con atención lo que hace única a cada historia.", description: "Patricia trabaja con sensibilidad, cercanía y compromiso: acompaña cada etapa, observa los vínculos y busca registrar tanto los momentos importantes como aquello que sucede alrededor." };
+
 export function getPortfolioCategory(slug: string) {
   return portfolioCategories.find((category) => category.slug === slug);
 }

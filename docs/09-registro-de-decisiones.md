@@ -208,6 +208,14 @@
 - **Responsive:** en pantallas pequeñas los bloques vuelven a apilarse verticalmente para conservar legibilidad y área táctil.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Recorrido ampliado del Portfolio
+
+- **Tipo:** avance de contenido y composición.
+- **Decisión:** sumar debajo de las categorías una mini galería, un texto breve sobre la forma de trabajo de Patricia y el formulario de contacto.
+- **Impacto:** el Portfolio ofrece una vista rápida de los universos fotográficos y un punto de contacto directo sin depender de otra página.
+- **Recursos:** la mini galería reutiliza imágenes provisionales locales, identificadas como tales y reemplazables por fotografías definitivas.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
