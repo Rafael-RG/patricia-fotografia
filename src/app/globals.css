@@ -57,9 +57,11 @@ p { margin: 0; }
 .portfolio-category-links { display: grid; gap: 1rem; }
 .portfolio-category { display: block; border-top: 1px solid color-mix(in srgb, var(--color-toasted-brown) 40%, transparent); padding-block: 1.25rem; transition: border-color .25s ease; }
 .portfolio-category:hover { border-color: var(--color-toasted-brown); }
-.portfolio-category-image { height: 13rem; margin-top: 1.75rem; overflow: hidden; }
-.portfolio-category-image .provisional-image { min-height: 100%; }
-.portfolio-category-image img { transition: transform .8s ease; }
+.portfolio-category-image { aspect-ratio: 1; margin-top: 1.75rem; overflow: hidden; }
+.portfolio-category-image .provisional-image { min-height: 0; height: 100%; }
+.portfolio-category-image img { object-position: center 42%; transition: transform .8s ease; }
+.portfolio-category-image-xv img { object-position: center 34%; }
+.portfolio-category-image-etapas-de-la-vida img { object-position: center 44%; }
 .portfolio-category:hover .portfolio-category-image img { transform: scale(1.04); }
 .category-icon { width: 3.25rem; height: 2.5rem; fill: none; stroke: var(--color-toasted-brown); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.25; transition: transform .25s ease, stroke .25s ease; }
 .portfolio-category:hover .category-icon { stroke: var(--color-carmine); transform: translateY(-.15rem); }

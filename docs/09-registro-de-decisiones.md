@@ -339,6 +339,13 @@
 - **Pendiente:** reemplazar estos archivos por fotografías definitivas validadas antes de publicar el portfolio.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Encuadre cuadrado de categorías
+
+- **Tipo:** ajuste de composición fotográfica.
+- **Decisión:** utilizar contenedores cuadrados para las imágenes bajo cada categoría y ajustar el punto focal de Bodas, XV y Etapas de la vida.
+- **Impacto:** las tres imágenes adquieren una proporción uniforme y conservan los elementos principales al recortarse.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
