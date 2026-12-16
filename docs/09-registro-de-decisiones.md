@@ -270,6 +270,13 @@
 - **Contenido:** las preguntas y respuestas quedan centralizadas en `src/content/faq.ts` para facilitar su revisión y actualización.
 - **Validación requerida:** sí.
 
+## 2026-12-15 — Jerarquía tipográfica de FAQ
+
+- **Tipo:** ajuste visual.
+- **Decisión:** aplicar Manrope a las preguntas, igual que al texto introductorio de la sección, y reducir el tamaño de preguntas y respuestas.
+- **Impacto:** la sección queda más sobria y discreta, conservando los colores ya validados.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
