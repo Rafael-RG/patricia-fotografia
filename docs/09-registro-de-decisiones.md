@@ -323,6 +323,14 @@
 - **Accesibilidad:** se conserva la desactivación de animaciones para `prefers-reduced-motion`.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Imagen bajo cada categoría
+
+- **Tipo:** avance visual.
+- **Decisión:** incorporar debajo de cada categoría del Home una fotografía referente a su universo: Bodas, XV y Etapas de la vida.
+- **Movimiento:** cada imagen utiliza el mismo efecto `Scroll reveal` aplicado al formulario.
+- **Recursos:** se reutilizan fotografías locales provisionales, identificadas como tales y reemplazables por material definitivo.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
