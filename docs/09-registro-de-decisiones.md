@@ -307,6 +307,14 @@
 - **Accesibilidad:** se conserva la excepción para `prefers-reduced-motion`.
 - **Validación requerida:** sí.
 
+## 2026-12-16 — Fondo inmersivo sin revelado
+
+- **Tipo:** ajuste de movimiento y composición.
+- **Decisión:** quitar la aparición progresiva de la fotografía inmersiva y mantenerla fija como fondo, replicando el comportamiento de la primera imagen del Home.
+- **Impacto:** el desplazamiento se concentra en el contenido editorial mientras la imagen permanece estable y visible.
+- **Responsive:** en móvil se mantiene la imagen dentro del flujo normal.
+- **Validación requerida:** sí.
+
 ### [AAAA-MM-DD] — [Título]
 
 - **Tipo:** decisión / avance / problema / pendiente.
